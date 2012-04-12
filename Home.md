@@ -10,6 +10,8 @@ To download the release stacks and our stacks locally:
 
 ## Preparing a New Stack
 
+ToDo
+
 ## Releasing - Legacy
 
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
@@ -28,3 +30,5 @@ This will create a version tag, distro named branch on your repo.
 * **zeroconf_implementations** : temporarily add `ROS_NOBUILD` in `zeroconf_jmdns` and `zeroconf_jmdns_demos`.
 
 ## Releasing - Catkin
+
+ToDo
