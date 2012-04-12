@@ -19,8 +19,16 @@ To download the release stacks and our stacks locally:
 * **Release** : create new versioned release (use the same version number as above).
 
 ```
-rosrun release create.py zeroconf_implementations 0.1.4
+rosrelease-legacy zeroconf_implementations 0.1.4 fuerte
 ```
+
+This will create a version tag, distro named branch on your repo.
+
+#### Specific Issues
+
+* **ecl_xxx** : needs a version bump in `ecl_build/cmake/ecl_package.cmake` also.
+* **zeroconf_implementations** : temporarily add `ROS_NOBUILD` in `zeroconf_jmdns` and `zeroconf_jmdns_demos`.
+
 
 
 ### Catkin Stacks
