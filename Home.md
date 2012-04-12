@@ -32,3 +32,8 @@ This will create a version tag, distro named branch on your repo.
 ## Releasing - Catkin
 
 ToDo
+
+## References
+
+1. [RosWiki - Releasing on Electric](http://www.ros.org/wiki/release/Releasing/electric)
+2. [RosWiki - Releasing on Fuerte](http://www.ros.org/wiki/release/Releasing/electric)
