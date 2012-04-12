@@ -3,5 +3,23 @@
 To download the release stacks and our stacks locally:
 
 ```
-rosinstall /opt/release https://raw.github.com/yujinrobot/yujin_release/master/release-fuerte.rosinstall
+sudo easy_install -U rospkg vcstools rosinstall rosdep
+> rosinstall /opt/release https://raw.github.com/yujinrobot/yujin_release/master/release-fuerte.rosinstall
 ```
+
+## Releasing
+
+### Preparing a New Stack
+
+### Old Stacks
+
+* **Version bump** : update the version number in each stack `CMakeLists.txt`
+* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run.
+* **Release** : create new versioned release (use the same version number as above).
+
+```
+rosrun release create.py zeroconf_implementations 0.1.4
+```
+
+
+### Catkin Stacks
