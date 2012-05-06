@@ -37,4 +37,4 @@ ToDo
 ## References
 
 1. [RosWiki - Releasing on Electric](http://www.ros.org/wiki/release/Releasing/electric)
-2. [RosWiki - Releasing on Fuerte](http://www.ros.org/wiki/release/Releasing/electric)
+2. [RosWiki - Releasing on Fuerte](http://www.ros.org/wiki/release/Releasing/fuerte)
