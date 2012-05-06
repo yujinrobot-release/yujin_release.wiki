@@ -8,10 +8,6 @@ To download the release stacks and our stacks locally:
 > rosinstall /opt/release https://raw.github.com/yujinrobot/yujin_release/master/release-fuerte.rosinstall
 ```
 
-## Preparing a New Stack
-
-ToDo
-
 ## Releasing - Legacy
 
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
