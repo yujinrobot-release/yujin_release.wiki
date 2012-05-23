@@ -22,7 +22,7 @@ This will create a version tag, distro named branch on your repo.
 
 **Specific Issues**
 
-* **ecl_xxx** : needs a version bump in `ecl_build/cmake/ecl_package.cmake` also.
+* **ecl_xxx** : needs a version bump in `ecl_build/cmake/ecl_package.cmake`, also versions.dox.
 * **zeroconf_implementations** : temporarily add `ROS_NOBUILD` in `zeroconf_jmdns` and `zeroconf_jmdns_demos`.
 * **qt_ros** : do not release any new versions of this stack - the last released version was 'dry', i.e. rosbuild. The master branch is now 'wet', i.e. catkinized. We have to wait a bit before we can do catkin releases.
 
