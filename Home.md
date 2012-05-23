@@ -34,3 +34,5 @@ ToDo
 
 1. [RosWiki - Releasing on Electric](http://www.ros.org/wiki/release/Releasing/electric)
 2. [RosWiki - Releasing on Fuerte](http://www.ros.org/wiki/release/Releasing/fuerte)
+3. [Release Report - Fuerte](http://www.ros.org/debbuild/fuerte.html)
+4. [Hudson - Build Status](http://build.willowgarage.com/)
