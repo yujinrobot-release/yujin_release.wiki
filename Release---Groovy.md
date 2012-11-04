@@ -1,6 +1,7 @@
 ## Current Stacks
 
 * **Dry**
+ * ros-groovy-ecl-tools|lite|core|navigation|manipulation
  * ros-groovy-qt-ros
 
 ## Releasing - Dry
