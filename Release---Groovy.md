@@ -23,14 +23,14 @@ You have to put rules for each repo type in the releases stack as described [her
 
 Similarly you also have to write a rule for the stack that you want to release. If upgrading don't worry about it - already done. If adding a new stack, then simply copy one of the yujin/stonier stacks to suit. Remember to make `version: null`
 
-
+### Upgrading a Release
 
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
 * [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run.
 * **Release** : create new versioned release (use the same version number as above).
 
 ```
-rosrelease-legacy zeroconf_implementations 0.1.4 fuerte
+rosrelease-legacy zeroconf_avahi_suite 0.1.6 groovy
 ```
 
 This will create a version tag, distro named branch on your repo.
