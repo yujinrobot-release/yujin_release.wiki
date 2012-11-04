@@ -1,13 +1,20 @@
 ## Workspace
 
-To download the release stacks and our stacks locally:
+## Releasing - Dry
+
+* http://www.ros.org/wiki/release
+
+### Get the Sources
+
+I've put the required sources into a rosinstaller in yujin_release for each ros version (following instructions [here](http://www.ros.org/wiki/release/Setup/Machine)). To download the release tools and our stacks to be released:
 
 ```
 > sudo apt-get install python-rosdep python-rospkg python-rosinstall
 > rosinstall /opt/release https://raw.github.com/yujinrobot/yujin_release/master/release-groovy.rosinstall
 ```
 
-## Releasing - Legacy
+### Setting up the Repo
+
 
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
 * [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run.
