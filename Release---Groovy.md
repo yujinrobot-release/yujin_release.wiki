@@ -1,5 +1,3 @@
-## Workspace
-
 ## Releasing - Dry
 
 * http://www.ros.org/wiki/release
