@@ -1,6 +1,7 @@
 ## Current Stacks
 
-* ros-groovy-qt-ros : dry
+* **Dry**
+ * ros-groovy-qt-ros
 
 ## Releasing - Dry
 
