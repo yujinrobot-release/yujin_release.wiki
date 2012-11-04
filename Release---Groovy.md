@@ -13,6 +13,9 @@ I've put the required sources into a rosinstaller in yujin_release for each ros 
 
 ### Setting up the Repo
 
+You have to put rules for each repo type in the releases stack as described [here](http://www.ros.org/wiki/release/Setup/Repository). Should only need to do this for any new git account or svn repo. Typically don't worry about it - already done.
+
+
 
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
 * [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run.
