@@ -21,6 +21,8 @@ I've put the required sources into a rosinstaller in yujin_release for each ros 
 
 You have to put rules for each repo type in the releases stack as described [here](http://www.ros.org/wiki/release/Setup/Repository). Should only need to do this for any new git account or svn repo. Typically don't worry about it - already done.
 
+Similarly you also have to write a rule for the stack that you want to release. If upgrading don't worry about it - already done. If adding a new stack, then simply copy one of the yujin/stonier stacks to suit.
+
 
 
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
