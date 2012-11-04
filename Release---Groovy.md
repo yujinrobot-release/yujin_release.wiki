@@ -6,8 +6,6 @@
 
 ## Releasing - Dry
 
-* http://www.ros.org/wiki/release
-
 ### Get the Sources
 
 I've put the required sources into a rosinstaller in yujin_release for each ros version (following instructions [here](http://www.ros.org/wiki/release/Setup/Machine)). To download the release tools and our stacks to be released:
@@ -38,16 +36,15 @@ This will create a version tag, distro named branch on your repo.
 **Specific Issues**
 
 * **ecl_xxx** : needs a version bump in `ecl_build/cmake/ecl_package.cmake`, also versions.dox.
-* **zeroconf_implementations** : temporarily add `ROS_NOBUILD` in `zeroconf_jmdns` and `zeroconf_jmdns_demos`.
 * **qt_ros** : do not release any new versions of this stack - the last released version was 'dry', i.e. rosbuild. The master branch is now 'wet', i.e. catkinized. We have to wait a bit before we can do catkin releases.
 
-## Releasing - Catkin
+## Releasing - Wet [Catkin]
 
 ToDo
 
 ## References
 
-1. [RosWiki - Releasing on Electric](http://www.ros.org/wiki/release/Releasing/electric)
-2. [RosWiki - Releasing on Fuerte](http://www.ros.org/wiki/release/Releasing/fuerte)
-3. [Release Report - Fuerte](http://www.ros.org/debbuild/fuerte.html)
-4. [Hudson - Build Status](http://build.willowgarage.com/)
+1. [Wiki](http://www.ros.org/wiki/release) - dry instructions
+2. [Hudson](http://build.willowgarage.com/) - dry builds
+3. [Bloom](http://ros-infrastructure.github.com/bloom/) - wet instructions
+4. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
