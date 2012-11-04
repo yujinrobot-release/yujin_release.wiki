@@ -1,3 +1,7 @@
+## Current Stacks
+
+* qt_ros : dry
+
 ## Releasing - Dry
 
 * http://www.ros.org/wiki/release
