@@ -3,8 +3,7 @@
 To download the release stacks and our stacks locally:
 
 ```
-> sudo apt-get install python-pip
-> sudo pip install -U rospkg vcstools rosinstall rosdep rosrelease
+> sudo apt-get install python-rosdep python-rospkg python-rosinstall
 > rosinstall /opt/release https://raw.github.com/yujinrobot/yujin_release/master/release-fuerte.rosinstall
 ```
 
