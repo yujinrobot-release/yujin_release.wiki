@@ -49,3 +49,4 @@ ToDo
 3. [Bloom](http://ros-infrastructure.github.com/bloom/) - wet instructions
 4. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
 5. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
+6. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
