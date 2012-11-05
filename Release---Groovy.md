@@ -51,6 +51,15 @@ ToDo
 5. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
 6. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
 
+## Tips
+
+### Shadow Repository
+
+Sometimes you want to grab the absolutely latest builds instead of the 2-4 week rotated releases. Change the apt-get repository to use 
+
+> deb http://packages.ros.org/ros-shadow-fixed/ubuntu precise main
+
+
 ## Local PreReleases
 
 Haven't tried these yet, but it should be possible to do local prerelease tests in a chroot.
