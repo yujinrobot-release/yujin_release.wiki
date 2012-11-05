@@ -50,3 +50,9 @@ ToDo
 4. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
 5. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
 6. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
+
+## Local PreReleases
+
+Haven't tried these yet, but it should be possible to do local prerelease tests in a chroot.
+
+* http://www.ros.org/wiki/jenkins_scripts
