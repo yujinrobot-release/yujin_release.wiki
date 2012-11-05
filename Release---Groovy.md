@@ -25,7 +25,7 @@ Similarly you also have to write a rule for the stack that you want to release. 
 ### Upgrading a Release
 
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
-* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run.
+* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run (quite broken right now - middle of groovy beta).
 * **Release** : create new versioned release (use the same version number as above).
 
 ```
