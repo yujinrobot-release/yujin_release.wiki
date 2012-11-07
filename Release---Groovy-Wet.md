@@ -15,11 +15,28 @@
 > git push origin master
 ```
 
+* In our real repo, make sure you have a `groovy-devel` branch and a new tag matching the version in your package.xml:
+
+```
+> cd ~/foo
+> git tag 0.1.7 -m "first catkin release."
+> git checkout -b groovy-devel
+> git push origin groovy-devel
+```
+
 * Tell bloom where our real repo is:
 
 ```
 > git bloom-config https://github.com/bar/foo.git git groovy-devel
 ```
+
+* Tell it to build debian rules:
+
+```
+> git bloom-release rosdebian groovy --distros precise
+> git push --all && git push --tag
+```
+
 
 ## References
 
