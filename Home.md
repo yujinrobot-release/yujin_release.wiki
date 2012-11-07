@@ -3,6 +3,7 @@
 * [[Release - Groovy Dry]]
 * [[Release - Groovy Wet]]
 * [[Release - Fuerte]]
+* [[Rosdep]]
 
 ## Current Stacks
 
