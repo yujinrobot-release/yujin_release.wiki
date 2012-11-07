@@ -1,4 +1,4 @@
-## Release Instructions
+## Instructions
 
 * [[Release - Groovy Dry]]
 * [[Release - Groovy Wet]]
