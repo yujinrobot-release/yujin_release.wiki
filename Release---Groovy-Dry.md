@@ -39,14 +39,9 @@ This will create a version tag, distro named branch on your repo.
 * **ecl_xxx** : needs a version bump in `ecl_build/cmake/ecl_package.cmake`, also versions.dox.
 * **qt_ros** : do not release any new versions of this stack - the last released version was 'dry', i.e. rosbuild. The master branch is now 'wet', i.e. catkinized. We have to wait a bit before we can do catkin releases.
 
-## Releasing - Wet [Catkin]
-
-ToDo
-
 ## References
 
 1. [Wiki](http://www.ros.org/wiki/release) - dry instructions
-2. [Hudson](http://build.willowgarage.com/) - dry builds
 3. [Bloom](http://ros-infrastructure.github.com/bloom/) - wet instructions
 4. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
 5. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
