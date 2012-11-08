@@ -1,3 +1,11 @@
+## Preparing your Package
+
+* Make sure you do a version bump in `package.xml`.
+
+## Testing Your Package
+
+* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
+
 ## Instructions
 
 * Install `python-bloom`
