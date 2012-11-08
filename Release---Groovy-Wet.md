@@ -1,7 +1,6 @@
 ## Preparing your Package
 
 * Make sure you do a version bump in `package.xml`.
-
 * Update a `groovy-devel` branch and a new tag matching the version in your package.xml:
 
 ```
