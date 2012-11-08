@@ -17,7 +17,7 @@
 ## Instructions
 
 * Install `python-bloom`
-* Create a new repo at https://github.com/organizations/yujinrobot-release
+* Create a new repo at https://github.com/yujinrobot-release
 * Initialise the repo
 
 ```
@@ -27,7 +27,7 @@
 > touch README.md
 > git add README.md
 > git commit -m "first commit message"
-> git remote add origin https://github.com/organizations/yujinrobot-release/foo-release.git
+> git remote add origin https://github.com/yujinrobot-release/foo-release.git
 > git push origin master
 ```
 
