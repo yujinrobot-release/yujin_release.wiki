@@ -2,6 +2,15 @@
 
 * Make sure you do a version bump in `package.xml`.
 
+* Update a `groovy-devel` branch and a new tag matching the version in your package.xml:
+
+```
+> cd ~/foo
+> git tag 0.1.7 -m "first catkin release."
+> git checkout -b groovy-devel
+> git push origin groovy-devel
+```
+
 ## Testing Your Package
 
 * [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
@@ -21,15 +30,6 @@
 > git commit -m "first commit message"
 > git remote add origin https://github.com/organizations/yujinrobot-release/foo-release.git
 > git push origin master
-```
-
-* In our real repo, make sure you have a `groovy-devel` branch and a new tag matching the version in your package.xml:
-
-```
-> cd ~/foo
-> git tag 0.1.7 -m "first catkin release."
-> git checkout -b groovy-devel
-> git push origin groovy-devel
 ```
 
 * Tell bloom where our real repo is:
