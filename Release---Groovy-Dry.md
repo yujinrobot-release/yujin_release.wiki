@@ -42,13 +42,6 @@ This will create a version tag, distro named branch on your repo.
 
 ## Tips
 
-### Shadow Repository
-
-Sometimes you want to grab the absolutely latest builds instead of the 2-4 week rotated releases. Change the apt-get repository to use 
-
-> deb http://packages.ros.org/ros-shadow-fixed/ubuntu precise main
-
-
 ## Local PreReleases
 
 Haven't tried these yet, but it should be possible to do local prerelease tests in a chroot.
