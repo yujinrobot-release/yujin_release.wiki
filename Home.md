@@ -13,3 +13,11 @@
  * ros-groovy-ecl-tools|lite|core|navigation|manipulation
  * ros-groovy-kobuki
  * ros-groovy-qt-ros
+
+## Tips
+
+### Shadow Repository
+
+Sometimes you want to grab the absolutely latest builds instead of the 2-4 week rotated releases. Change the apt-get repository to use 
+
+> deb http://packages.ros.org/ros-shadow-fixed/ubuntu precise main
