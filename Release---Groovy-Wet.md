@@ -41,7 +41,7 @@
 * Tell it to build debian rules (might want to add a --prefix with version number here?):
 
 ```
-> git bloom-release rosdebian groovy --distros precise
+> git bloom-release rosdebian groovy
 > git push --all && git push --tag
 ```
 
