@@ -6,6 +6,7 @@
 ```
 > cd ~/foo
 > git tag 0.1.7 -m "first catkin release."
+> git push --tags
 > git checkout -b groovy-devel
 > git push origin groovy-devel
 ```
