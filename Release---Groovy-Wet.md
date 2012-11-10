@@ -38,10 +38,10 @@
 > git bloom-config https://github.com/bar/foo.git git groovy-devel
 ```
 
-* Tell it to build debian rules (might want to add a --prefix with version number here?):
+* Tell it to build debian rules (remove the specific --distros later, also might want to add a --prefix with version number here?):
 
 ```
-> git bloom-release rosdebian groovy
+> git bloom-release rosdebian groovy --distros precise
 > git push --all && git push --tag
 ```
 
