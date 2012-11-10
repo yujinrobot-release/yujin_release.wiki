@@ -11,6 +11,12 @@
 > git push origin groovy-devel
 ```
 
+## Registering your package
+
+* https://github.com/ros/rosdistro/tree/master/releases
+
+Visit the above link, click on groovy-devel.yaml and groovy.yaml in turn, edit the file, make the changes and process (immediately spins a pull request).
+
 ## Testing Your Package
 
 * [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
