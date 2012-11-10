@@ -29,7 +29,7 @@
 > git add README.md
 > git commit -m "first commit message"
 > git remote add origin https://github.com/yujinrobot-release/foo-release.git
-> git push origin master
+> git push -u origin master
 ```
 
 * Tell bloom where our real repo is:
