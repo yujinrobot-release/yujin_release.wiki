@@ -16,7 +16,7 @@ Note: if you need to delete tag or branch first,
 ```
 > git tag -d 0.1.7
 > git push origin :refs/tags/0.1.7
-> > git push origin --delete groovy-devel
+> git push origin --delete groovy-devel
 ```
 
 ## Registering your package
