@@ -11,6 +11,14 @@
 > git push origin groovy-devel
 ```
 
+Note: if you need to delete tag or branch first,
+
+```
+> git tag -d 0.1.7
+> git push origin :refs/tags/0.1.7
+> > git push origin --delete groovy-devel
+```
+
 ## Registering your package
 
 * https://github.com/ros/rosdistro/tree/master/releases
