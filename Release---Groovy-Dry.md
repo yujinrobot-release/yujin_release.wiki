@@ -6,7 +6,7 @@ I've put the required sources into a rosinstaller in yujin_release for each ros 
 
 ```
 > sudo apt-get install python-rosdep python-rospkg python-rosinstall
-> rosinstall /opt/release https://raw.github.com/yujinrobot/yujin_release/master/release-groovy.rosinstall
+> rosinstall /opt/release https://raw.github.com/yujinrobot-release/yujin_release/master/release-groovy.rosinstall
 ```
 
 ### Setting up the Repo
