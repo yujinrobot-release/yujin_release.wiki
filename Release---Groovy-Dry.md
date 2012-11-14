@@ -5,7 +5,7 @@
 I've put the required sources into a rosinstaller in yujin_release for each ros version (following instructions [here](http://www.ros.org/wiki/release/Setup/Machine)). To download the release tools and our stacks to be released:
 
 ```
-> sudo apt-get install python-rosdep python-rospkg python-rosinstall
+> sudo apt-get install python-rosdep python-rospkg python-rosinstall python-rosrelease
 > rosinstall /opt/release https://raw.github.com/yujinrobot-release/yujin_release/master/release-groovy.rosinstall
 ```
 
