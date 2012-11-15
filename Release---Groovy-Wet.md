@@ -36,20 +36,20 @@ Visit the above link, click on groovy-devel.yaml and groovy.yaml in turn, edit t
 * Initialise the repo
 
 ```
-> mkdir ~/foo-release
-> cd ~/foo-release
+> mkdir ~/zeroconf_msgs-release
+> cd ~/zeroconf_msgs-release
 > git init .
 > touch README.md
 > git add README.md
 > git commit -m "first commit message"
-> git remote add origin https://github.com/yujinrobot-release/foo-release.git
+> git remote add origin https://github.com/yujinrobot-release/zeroconf_msgs-release.git
 > git push -u origin master
 ```
 
 * Tell bloom where our real repo is:
 
 ```
-> git bloom-config https://github.com/bar/foo.git git groovy-devel
+> git bloom-config https://github.com/stonier/zeroconf_msgs.git git groovy-devel
 ```
 
 * Tell it to build debian rules (remove the specific --distros later, also might want to add a --prefix with version number here?):
@@ -62,7 +62,7 @@ Visit the above link, click on groovy-devel.yaml and groovy.yaml in turn, edit t
 * Testing
 
 ```
-> git checkout debian/groovy/precise/zeroconf_comms
+> git checkout debian/ros-groovy-zeroconf_msgs_0.1.8-0_precise
 > git-buildpackage -uc -us --git-ignore-branch
 ```
 
