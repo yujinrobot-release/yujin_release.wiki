@@ -8,7 +8,7 @@
 ## Current Stacks
 
 * **Groovy - Wet**
- * ros-groovy-zeroconf-comms, ros-groovy-zeroconf-avahi
+ * ros-groovy-zeroconf-msgs, ros-groovy-zeroconf-avahi
 * **Groovy - Dry**
  * ros-groovy-ecl-tools|lite|core|navigation|manipulation
  * ros-groovy-kobuki
