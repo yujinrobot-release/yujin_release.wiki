@@ -9,7 +9,7 @@ I've put the required sources into a rosinstaller in yujin_release for each ros 
 > rosinstall /opt/release https://raw.github.com/yujinrobot-release/yujin_release/master/release-groovy.rosinstall
 ```
 
-### Setting up the Repo
+### First Time Release
 
 You have to put rules for each repo type in the releases stack as described [here](http://www.ros.org/wiki/release/Setup/Repository). Should only need to do this for any new git account or svn repo. Typically don't worry about it - already done.
 
