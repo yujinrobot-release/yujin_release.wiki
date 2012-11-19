@@ -26,3 +26,9 @@
 Sometimes you want to grab the absolutely latest builds instead of the 2-4 week rotated releases. Change the apt-get repository to use 
 
 > deb http://packages.ros.org/ros-shadow-fixed/ubuntu precise main
+
+### Building Repository
+
+Before things even go into shadow-fixed, you can find them on the building repo. These will go into shadow-fixed every time jenkins finishes a full sweep.
+
+> http://50.28.27.175/repos/building/
