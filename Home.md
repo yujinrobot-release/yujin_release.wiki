@@ -12,12 +12,25 @@
  * ros-groovy-zeroconf-msgs, ros-groovy-zeroconf-avahi
 * **Groovy - Dry**
  * ros-groovy-ecl-tools|lite|core|navigation|manipulation
- * ros-groovy-kobuki
- * ros-groovy-qt-ros
+ * ros-groovy-kobuki-msgs
 * **Fuerte**
  * ros-fuerte-ecl-tools|lite|core|navigation|manipulation
- * ros-fuerte-zeroconf-comms, ros-fuerte-zeroconf-avahi
+ * ros-fuerte-zeroconf-msgs
  * ros-groovy-qt-ros
+
+## Pending Stacks
+
+* **Groovy - Wet**
+ * ros-groovy-ecl-tools|lite|core|navigation|manipulation [upgrade to github catkinized versions]
+ * ros-groovy-qt-ros [need to catkinize]
+* **Groovy - Dry**
+ * ros-groovy-kobuki [test-suite failing dependency]
+ * ros-fuerte-rocon-multimaster
+ * ros-fuerte-rocon-msgs
+* **Fuerte**
+ * ros-fuerte-zeroconf-avahi-suite [still depending on old zeroconf_comms]
+ * ros-fuerte-rocon-multimaster
+ * ros-fuerte-rocon-msgs
 
 ## Tips
 
