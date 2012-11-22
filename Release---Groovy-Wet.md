@@ -72,3 +72,15 @@ Visit the above link, click on groovy-devel.yaml and groovy.yaml in turn, edit t
 2. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
 3. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
 4. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
+
+## Troubleshooting
+
+*Could not resolve rosdep key xxx*
+
+Probably you need to re-initialise your rosdep database for groovy. 
+
+```
+> sudo rm /etc/ros/rosdep/sources.list.d/20-default.list 
+> sudo rosdep init
+> rosdep update
+```
