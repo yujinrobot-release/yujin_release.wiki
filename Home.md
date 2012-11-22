@@ -9,9 +9,6 @@
 ## Current Stacks
 
 * **Groovy - Wet**
- * ros-groovy-zeroconf-msgs [0.1.8]
- * ros-groovy-zeroconf-avahi [0.1.8]
- * ros-groovy-zeroconf-demos [0.1.8]
 * **Groovy - Dry**
  * ros-groovy-ecl-tools|lite|core|navigation|manipulation [0.44.0]
  * ros-groovy-kobuki [0.1.5]
@@ -24,13 +21,16 @@
 ## Pending Stacks
 
 * **Groovy - Wet**
+ * ros-groovy-zeroconf-msgs [0.1.8->0.2.0]
+ * ros-groovy-zeroconf-avahi [0.1.8->0.2.0]
+ * ros-groovy-zeroconf-demos [0.1.8->0.2.0]
  * ros-groovy-ecl-tools|lite|core|navigation|manipulation [upgrade to github catkinized versions]
  * ros-groovy-qt-ros [need to catkinize]
 * **Groovy - Dry**
  * ros-groovy-rocon-multimaster
 * **Fuerte**
- * ros-fuerte-zeroconf-avahi-suite [waiting for bumped version to compile, 0.1.8]
- * ros-fuerte-zeroconf-msgs [waiting for bumped version to compile, 0.1.8]
+ * ros-fuerte-zeroconf-avahi-suite [0.1.6->0.1.8]
+ * ros-fuerte-zeroconf-msgs [0.1.6->0.1.8]
  * ros-fuerte-rocon-multimaster
  * ros-fuerte-rocon-msgs
 
