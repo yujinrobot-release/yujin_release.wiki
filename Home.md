@@ -11,8 +11,9 @@
 * **Groovy - Wet**
  * ros-groovy-zeroconf-msgs, ros-groovy-zeroconf-avahi
 * **Groovy - Dry**
- * ros-groovy-ecl-tools|lite|core|navigation|manipulation
+ * ros-groovy-ecl-tools|lite|core|navigation|manipulation [0.44.0]
  * ros-groovy-kobuki-msgs
+ * ros-groovy-rocon-msgs [0.1.2]
 * **Fuerte**
  * ros-fuerte-ecl-tools|lite|core|navigation|manipulation
  * ros-fuerte-zeroconf-msgs
@@ -25,8 +26,7 @@
  * ros-groovy-qt-ros [need to catkinize]
 * **Groovy - Dry**
  * ros-groovy-kobuki [test-suite failing dependency]
- * ros-fuerte-rocon-multimaster
- * ros-fuerte-rocon-msgs
+ * ros-groovy-rocon-multimaster
 * **Fuerte**
  * ros-fuerte-zeroconf-avahi-suite [still depending on old zeroconf_comms]
  * ros-fuerte-rocon-multimaster
