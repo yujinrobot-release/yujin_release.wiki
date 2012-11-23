@@ -1,8 +1,10 @@
-## Preparing your Package
+## Preparations
 
-* Make sure you do a version bump in `package.xml`.
-* Update a `groovy-devel` branch and a new tag matching the version in your package.xml:
+* Install `python-bloom`
 
+## First Time
+
+* Set version, create tag and branch.
 ```
 > cd ~/foo
 > git tag 0.1.7 -m "first catkin release."
@@ -11,28 +13,8 @@
 > git push origin groovy-devel
 ```
 
-Note: if you need to delete tag or branch first,
-
-```
-> git tag -d 0.1.7
-> git push origin :refs/tags/0.1.7
-> git push origin --delete groovy-devel
-```
-
-## Registering your package
-
-* https://github.com/ros/rosdistro/tree/master/releases
-
-Visit the above link, click on groovy-devel.yaml and groovy.yaml in turn, edit the file, make the changes and process (immediately spins a pull request).
-
-## Testing Your Package
-
 * [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
-
-## Instructions
-
-* Install `python-bloom`
-* Create a new repo at https://github.com/yujinrobot-release
+* Create a new repo at https://github.com/yujinrobot-release named xxx-release
 * Initialise the repo
 
 ```
@@ -46,22 +28,48 @@ Visit the above link, click on groovy-devel.yaml and groovy.yaml in turn, edit t
 > git push -u origin master
 ```
 
-* Tell bloom where our real repo is:
+* Bloom it
 
 ```
+> cd zeroconf_msgs-release
 > git bloom-config https://github.com/stonier/zeroconf_msgs.git git groovy-devel
-```
-
-* Tell it to build debian rules (remove the specific --distros later, also might want to add a --prefix with version number here?):
-
-```
-> git bloom-release rosdebian groovy --distros precise
+> git bloom-release rosdebian groovy
 > git push --all && git push --tag
 ```
 
-* Testing
+* Register your package at https://github.com/ros/rosdistro/tree/master/releases
+ * Click on groovy-devel.yaml and groovy.yaml, edit, insert ??? and process (immediately spins a pull request).
+
+## Version Bump
+
+* Make sure you do the version bump in `package.xml`.
+* Update the `groovy-devel` branch and a new tag matching the version in your package.xml:
+
+Note: if you need to delete tag or branch first,
 
 ```
+> git tag -d 0.1.7
+> git push origin :refs/tags/0.1.7
+> git push origin --delete groovy-devel
+```
+
+* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
+* Clone the release repo and bloom it
+
+```
+> git clone https://github.com/yujinrobot-release/zeroconf_msgs-release.git
+> cd zeroconf_msgs-release
+> git bloom-config https://github.com/stonier/zeroconf_msgs.git git groovy-devel
+> git bloom-release rosdebian groovy
+> git push --all && git push --tag
+```
+
+* Update your repo in [https://github.com/ros/rosdistro/tree/master/releases](rosdistro) in groovy.yaml
+
+## Testing
+
+```
+> cd zeroconf_msgs-release
 > git checkout debian/ros-groovy-zeroconf_msgs_0.1.8-0_precise
 > git-buildpackage -uc -us --git-ignore-branch
 ```
