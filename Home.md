@@ -9,11 +9,11 @@
 ## Current Stacks
 
 * **Groovy - Wet**
-* **Groovy - Dry**
- * ros-groovy-ecl-tools|lite|core|navigation|manipulation [0.44.0]
  * ros-groovy-zeroconf-msgs [0.2.0]
  * ros-groovy-zeroconf-avahi [0.2.0]
  * ros-groovy-zeroconf-demos [0.2.0]
+* **Groovy - Dry**
+ * ros-groovy-ecl-tools|lite|core|navigation|manipulation [0.44.0]
  * ros-groovy-kobuki [0.1.5]
  * ros-groovy-kobuki-msgs [0.1.1]
  * ros-groovy-rocon-msgs [0.1.2]
