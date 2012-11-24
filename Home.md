@@ -11,6 +11,9 @@
 * **Groovy - Wet**
 * **Groovy - Dry**
  * ros-groovy-ecl-tools|lite|core|navigation|manipulation [0.44.0]
+ * ros-groovy-zeroconf-msgs [0.2.0]
+ * ros-groovy-zeroconf-avahi [0.2.0]
+ * ros-groovy-zeroconf-demos [0.2.0]
  * ros-groovy-kobuki [0.1.5]
  * ros-groovy-kobuki-msgs [0.1.1]
  * ros-groovy-rocon-msgs [0.1.2]
@@ -21,17 +24,14 @@
 ## Pending Stacks
 
 * **Groovy - Wet**
- * ros-groovy-zeroconf-msgs [0.1.8->0.2.0]
- * ros-groovy-zeroconf-avahi [0.1.8->0.2.0]
- * ros-groovy-zeroconf-demos [0.1.8->0.2.0]
- * ros-groovy-ecl-tools|lite|core|navigation|manipulation [upgrade to github catkinized versions]
+ * ros-groovy-ecl-tools|lite|core|navigation|manipulation [0.44.0 - 0.50.0]
  * ros-groovy-qt-ros [need to catkinize]
 * **Groovy - Dry**
- * ros-groovy-rocon-multimaster
+ * ros-groovy-rocon-multimaster [0.1.2]
 * **Fuerte**
  * ros-fuerte-zeroconf-avahi-suite [0.1.6->0.1.8]
  * ros-fuerte-zeroconf-msgs [0.1.6->0.1.8]
- * ros-fuerte-rocon-multimaster
+ * ros-fuerte-rocon-multimaster [0.1.2]
  * ros-fuerte-rocon-msgs
 
 ## Tips
