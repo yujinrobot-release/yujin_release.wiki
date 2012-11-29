@@ -42,7 +42,8 @@
 
 ## Version Bump
 
-* Make sure you do the version bump in `package.xml`.
+* If you're doing a code bump, make sure you do the version bump in `package.xml`.
+ * If only doing a rebuild, then increment the rebuild number below.
 * Update the `groovy-devel` branch and a new tag matching the version in your package.xml:
 * [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
 * Clone the release repo and bloom it
