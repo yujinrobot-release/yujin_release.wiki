@@ -40,7 +40,7 @@
 * Register your package at https://github.com/ros/rosdistro/tree/master/releases
  * Click on groovy-devel.yaml and groovy.yaml, edit, insert ??? and process (immediately spins a pull request).
 
-## Version Bump
+## Version Bump/Rebuild
 
 * If you're doing a code bump, make sure you do the version bump in `package.xml`.
  * If only doing a rebuild, then increment the rebuild number below.
@@ -59,7 +59,6 @@
 ```
 > git clone https://github.com/yujinrobot-release/zeroconf_msgs-release.git
 > cd zeroconf_msgs-release
-> git bloom-config https://github.com/stonier/zeroconf_msgs.git git groovy-devel
 > git bloom-release rosdebian groovy
 # If you're doing a build-rerun only, set the build increment number (e.g. 0.50.0-0, 0.50.0-1)
 # git bloom-release rosdebian -i 1 groovy
