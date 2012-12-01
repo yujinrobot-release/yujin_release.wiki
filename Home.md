@@ -24,7 +24,7 @@
  * ros-fuerte-zeroconf-avahi-suite [0.1.9]
  * ros-fuerte-zeroconf-msgs [0.1.9]
  * ros-fuerte-rocon-multimaster [0.1.2]
- * ros-fuerte-rocon-msgs
+ * ros-fuerte-rocon-msgs [0.1.2]
  * ros-fuerte-qt-ros [0.1.1]
 
 ## Pending Stacks
