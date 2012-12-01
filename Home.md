@@ -10,8 +10,8 @@
 
 * **Groovy - Wet**
  * ros-groovy-zeroconf-msgs [0.2.0]
- * ros-groovy-zeroconf-avahi [0.2.0]
- * ros-groovy-zeroconf-demos [0.2.0]
+ * ros-groovy-zeroconf-avahi [0.2.1]
+ * ros-groovy-zeroconf-demos [0.2.1]
  * ros-groovy-ecl-tools [0.50.0]
 * **Groovy - Dry**
  * ros-groovy-ecl-lite|core|navigation|manipulation [0.44.0]
