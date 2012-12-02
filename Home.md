@@ -46,3 +46,7 @@ Sometimes you want to grab the absolutely latest builds instead of the 2-4 week 
 Before things even go into shadow-fixed, you can find them on the building repo. These will go into shadow-fixed every time jenkins finishes a full sweep.
 
 > http://50.28.27.175/repos/building/
+
+### Status Updates
+
+> http://www.ros.org/debbuild/
