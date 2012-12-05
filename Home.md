@@ -23,6 +23,7 @@
  * ros-groovy-kobuki-msgs [0.1.1]
  * ros-groovy-rocon-multimaster [0.1.2]
  * ros-groovy-rocon-msgs [0.1.2]
+
 * **Fuerte**
  * ros-fuerte-ecl-tools|lite|core|navigation|manipulation [0.44.0]
  * ros-fuerte-zeroconf-avahi-suite [0.1.9]
@@ -34,8 +35,10 @@
 ## Pending Stacks
 
 * **Groovy - Wet**
- * ros-groovy-ecl-tools|lite|core|navigation|manipulation [0.44.0 - 0.50.0]
+ * ros-groovy-ecl-navigation [0.44.0 - 0.50.0]
  * ros-groovy-qt-ros [need to catkinize]
+* **Groovy - Dry**
+ * ros-groovy-yujin-ocs [0.1.0]
 
 ## Tips
 
