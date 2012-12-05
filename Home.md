@@ -54,3 +54,7 @@ Before things even go into shadow-fixed, you can find them on the building repo.
 ### Status Updates
 
 > http://www.ros.org/debbuild/
+
+## Private Jenkins
+
+* [jenkins_tools](http://www.ros.org/wiki/jenkins_tools)
