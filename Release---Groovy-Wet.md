@@ -49,6 +49,8 @@
 ```
 > git tag 0.1.7 -m "first catkin release."
 > git push --tags
+# Delete the old groovy-devel and remake
+> git push origin --delete groovy-devel
 > git checkout -b groovy-devel
 > git push origin groovy-devel
 ```
