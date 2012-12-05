@@ -13,8 +13,12 @@
  * ros-groovy-zeroconf-avahi [0.2.1]
  * ros-groovy-zeroconf-demos [0.2.1]
  * ros-groovy-ecl-tools [0.50.0]
+ * ros-groovy-ecl-lite [0.50.1]
+ * ros-groovy-ecl-core [0.50.1]
+ * ros-groovy-ecl-manipulation [0.50.0]
+
 * **Groovy - Dry**
- * ros-groovy-ecl-lite|core|navigation|manipulation [0.44.0]
+ * ros-groovy-ecl-navigation [0.44.0]
  * ros-groovy-kobuki [0.1.5]
  * ros-groovy-kobuki-msgs [0.1.1]
  * ros-groovy-rocon-multimaster [0.1.2]
