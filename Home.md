@@ -9,13 +9,15 @@
 ## Current Stacks
 
 * **Groovy - Wet**
- * ros-groovy-zeroconf-msgs [0.2.0]
- * ros-groovy-zeroconf-avahi [0.2.1]
- * ros-groovy-zeroconf-demos [0.2.1]
- * ros-groovy-ecl-tools [0.50.0]
- * ros-groovy-ecl-lite [0.50.1]
- * ros-groovy-ecl-core [0.50.1]
- * ros-groovy-ecl-manipulation [0.50.0]
+ * zeroconf-msgs [0.2.0]
+ * zeroconf-avahi [0.2.1]
+ * zeroconf-demos [0.2.1]
+ * ecl-tools [0.50.0]
+ * ecl-lite [0.50.1]
+ * ecl-core [0.50.1]
+ * ecl-manipulation [0.50.0]
+ * ecl-navigation [0.50.1]
+ * turtlebot-create [0.1.2]
 
 * **Groovy - Dry**
  * ros-groovy-ecl-navigation [0.44.0]
@@ -35,10 +37,11 @@
 ## Pending Stacks
 
 * **Groovy - Wet**
- * ros-groovy-ecl-navigation [0.44.0 - 0.50.0]
- * ros-groovy-qt-ros [need to catkinize]
+ * qt-ros [need to catkinize]
 * **Groovy - Dry**
- * ros-groovy-yujin-ocs [0.1.0]
+ * yujin-ocs [0.1.0]
+ * turtlebot-viz
+ * turtlebot
 
 ## Tips
 
