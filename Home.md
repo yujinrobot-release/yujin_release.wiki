@@ -40,6 +40,7 @@
  * qt-ros [need to catkinize]
 * **Groovy - Dry**
  * yujin-ocs [0.1.0]
+ * kobuki
  * turtlebot-viz
  * turtlebot
 
