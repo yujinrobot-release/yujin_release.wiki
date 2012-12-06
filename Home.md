@@ -10,8 +10,7 @@
 
 * **Groovy - Wet**
  * zeroconf-msgs [0.2.0]
- * zeroconf-avahi [0.2.1]
- * zeroconf-demos [0.2.1]
+ * zeroconf-avahi-suite [0.2.1] (zeroconf_avahi, zeroconf_demos)
  * ecl-tools [0.50.0]
  * ecl-lite [0.50.1]
  * ecl-core [0.50.1]
@@ -40,8 +39,8 @@
  * qt-ros [need to catkinize]
 * **Groovy - Dry**
  * yujin-ocs [0.1.0]
- * kobuki
- * turtlebot-viz
+ * kobuki [0.1.7]
+ * turtlebot-viz [1.0.3]
  * turtlebot
 
 ## Tips
