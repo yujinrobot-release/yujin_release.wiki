@@ -10,7 +10,7 @@
 
 * **Groovy - Wet**
  * zeroconf-msgs [0.2.0]
- * zeroconf-avahi-suite [0.2.1] (zeroconf_avahi, zeroconf_demos)
+ * zeroconf-avahi-suite [0.2.1]
  * ecl-tools [0.50.0]
  * ecl-lite [0.50.1]
  * ecl-core [0.50.1]
