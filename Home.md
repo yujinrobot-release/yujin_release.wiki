@@ -45,6 +45,25 @@
 
 ## Tips
 
+### Is It In Queue?
+
+Jenkins scans updates to rosdistro to look for new things it should build - to see whether it has been picked up, visit 
+
+> http://jenkins.willowgarage.com:8080/job/groovy-reconfigure-release-jobs/
+
+### Shadow Repository
+
+Sometimes you want to grab the absolutely latest builds instead of the 2-4 week rotated releases. Change the apt-get repository to use 
+
+> deb http://packages.ros.org/ros-shadow-fixed/ubuntu precise main
+
+### Building Repository
+
+Before things even go into shadow-fixed, you can find them on the building repo. These will go into shadow-fixed every time jenkins finishes a full sweep.
+
+> http://50.28.27.175/repos/building/
+
+### Status Updates
 ### Shadow Repository
 
 Sometimes you want to grab the absolutely latest builds instead of the 2-4 week rotated releases. Change the apt-get repository to use 
