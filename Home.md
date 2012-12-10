@@ -20,8 +20,8 @@
 
 * **Groovy - Dry**
  * ros-groovy-ecl-navigation [0.44.0]
- * ros-groovy-kobuki [0.1.5]
- * ros-groovy-kobuki-msgs [0.1.1]
+ * ros-groovy-kobuki [0.1.8]
+ * ros-groovy-kobuki-msgs [0.1.2]
  * ros-groovy-rocon-multimaster [0.1.2]
  * ros-groovy-rocon-msgs [0.1.2]
 
@@ -31,6 +31,8 @@
  * ros-fuerte-zeroconf-msgs [0.1.9]
  * ros-fuerte-rocon-multimaster [0.1.2]
  * ros-fuerte-rocon-msgs [0.1.2]
+ * ros-groovy-kobuki [0.1.8]
+ * ros-groovy-kobuki-msgs [0.1.2]
  * ros-fuerte-qt-ros [0.1.1]
 
 ## Pending Stacks
