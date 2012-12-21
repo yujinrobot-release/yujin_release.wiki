@@ -18,6 +18,7 @@
  * ecl-navigation [0.50.2]
  * turtlebot-create [1.9.0]
  * turtlebot-viz [1.9.0]
+ * turtlebot [1.9.0]
 
 * **Groovy - Dry**
  * ros-groovy-kobuki [0.1.9]
