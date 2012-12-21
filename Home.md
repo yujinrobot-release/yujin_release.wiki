@@ -11,17 +11,17 @@
 * **Groovy - Wet**
  * zeroconf-msgs [0.2.0]
  * zeroconf-avahi-suite [0.2.1]
- * ecl-tools [0.50.0]
- * ecl-lite [0.50.1]
- * ecl-core [0.50.1]
- * ecl-manipulation [0.50.0]
- * ecl-navigation [0.50.1]
- * turtlebot-create [0.1.2]
+ * ecl-tools [0.50.1]
+ * ecl-lite [0.50.2]
+ * ecl-core [0.50.2]
+ * ecl-manipulation [0.50.1]
+ * ecl-navigation [0.50.2]
+ * turtlebot-create [1.9.0]
+ * turtlebot-viz [1.9.0]
 
 * **Groovy - Dry**
- * ros-groovy-ecl-navigation [0.44.0]
- * ros-groovy-kobuki [0.1.8]
- * ros-groovy-kobuki-msgs [0.1.2]
+ * ros-groovy-kobuki [0.1.9]
+ * ros-groovy-kobuki-msgs [0.1.6]
  * ros-groovy-rocon-multimaster [0.1.2]
  * ros-groovy-rocon-msgs [0.1.2]
 
