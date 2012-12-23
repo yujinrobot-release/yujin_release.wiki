@@ -16,15 +16,18 @@
  * ecl-core [0.50.3]
  * ecl-manipulation [0.50.1]
  * ecl-navigation [0.50.2]
- * turtlebot-create [1.9.0]
- * turtlebot-viz [1.9.0]
- * turtlebot [1.9.0]
 
 * **Groovy - Dry**
- * ros-groovy-kobuki [0.1.9]
- * ros-groovy-kobuki-msgs [0.1.6]
+ * ros-groovy-kobuki [0.2.1]
+ * ros-groovy-kobuki-msgs [0.2.0]
+ * ros-groovy-kobuki-desktop [0.1.2]
  * ros-groovy-rocon-multimaster [0.2.1]
  * ros-groovy-rocon-msgs [0.2.0]
+ * ros-groovy-yujin-ocs [0.1.1]
+ * turtlebot-create [1.9.0]
+ * turtlebot-viz [1.9.1]
+ * turtlebot [1.9.1]
+ * turtlebot-simulator [1.9.0]
 
 * **Fuerte**
  * ros-fuerte-ecl-tools|lite|core|navigation|manipulation [0.44.0]
@@ -41,10 +44,8 @@
 * **Groovy - Wet**
  * qt-ros [need to catkinize]
 * **Groovy - Dry**
- * yujin-ocs [0.1.0]
- * kobuki [0.1.7]
  * turtlebot-viz [1.0.3]
- * turtlebot
+
 
 ## Tips
 
