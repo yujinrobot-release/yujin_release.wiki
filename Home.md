@@ -43,9 +43,6 @@
 
 * **Groovy - Wet**
  * qt-ros [need to catkinize]
-* **Groovy - Dry**
- * turtlebot-viz [1.0.3]
-
 
 ## Tips
 
