@@ -23,7 +23,7 @@
 * **Groovy - Dry**
  * ros-groovy-kobuki [0.1.9]
  * ros-groovy-kobuki-msgs [0.1.6]
- * ros-groovy-rocon-multimaster [0.2.0]
+ * ros-groovy-rocon-multimaster [0.2.1]
  * ros-groovy-rocon-msgs [0.2.0]
 
 * **Fuerte**
