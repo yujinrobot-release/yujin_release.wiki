@@ -28,6 +28,7 @@
  * turtlebot-viz [1.9.1]
  * turtlebot [1.9.1]
  * turtlebot-simulator [1.9.0]
+ * turtlebot-apps [1.9.0]
 
 * **Fuerte**
  * ros-fuerte-ecl-tools|lite|core|navigation|manipulation [0.44.0]
