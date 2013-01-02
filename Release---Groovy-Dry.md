@@ -46,6 +46,8 @@ This will create a version tag, distro named branch on your repo.
 * If it's a minor in-release change, bump the patch number. 
 * If it's a big change, bump the minor number.
 * If releases are no longer compatible going from one ros to the next, bump the minor number.
+* If it becomes stable/mature, bump straight to 1.0.
+* If it's a radical extremist terrorist style change, bump major.
 
 ### Local PreReleases
 
