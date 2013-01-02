@@ -39,7 +39,15 @@ This will create a version tag, distro named branch on your repo.
 
 ## Tips
 
-## Local PreReleases
+### Version Bump Increment
+
+`major.minor.patch`
+
+* If it's a minor in-release change, bump the patch number. 
+* If it's a big change, bump the minor number.
+* If releases are no longer compatible going from one ros to the next, bump the minor number.
+
+### Local PreReleases
 
 Haven't tried these yet, but it should be possible to do local prerelease tests in a chroot.
 
