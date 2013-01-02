@@ -18,7 +18,7 @@ Similarly you also have to write a rule for the stack that you want to release. 
 ### Upgrading a Release
 
 * [Prerelease](http://packages.ros.org/prerelease/) : really important, you'll lose days of work if you don't do this (and piss Tully off).
-* **Version bump** : update the version number in each stack `CMakeLists.txt`
+* **Version bump** : update the version number in the stack `CMakeLists.txt`
 * **Release** : create new versioned release (use the same version number as above).
 
 ```
@@ -26,6 +26,8 @@ rosrelease-legacy zeroconf_avahi_suite 0.1.6 groovy
 ```
 
 This will create a version tag, distro named branch on your repo.
+
+* **ChangeLists** : check the project commits between the last update and this one and finally update the changelist on ros wiki (e.g. http://ros.org/wiki/kobuki/ChangeList)
 
 ## References
 
