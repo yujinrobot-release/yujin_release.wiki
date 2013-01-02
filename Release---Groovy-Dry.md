@@ -18,7 +18,7 @@ Similarly you also have to write a rule for the stack that you want to release. 
 ### Upgrading a Release
 
 * [Prerelease](http://packages.ros.org/prerelease/) : really important, you'll lose days of work if you don't do this (and piss Tully off).
-* **Version bump** : update the version number in the stack `CMakeLists.txt`
+* **Version bump** : update the version number in the stack `CMakeLists.txt`. Commit with the version number as the message, e.g. `git commit -a -m "0.1.9"`. This makes it easy to track.
 * **Release** : create new versioned release (use the same version number as above).
 
 ```
