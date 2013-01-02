@@ -84,6 +84,10 @@
 3. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
 4. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
 
+**Specific Issues**
+
+* **ecl_xxx** : needs a version bump in `ecl_build/cmake/ecl_package.cmake`, also versions.dox.
+
 ## Troubleshooting
 
 *Could not resolve rosdep key xxx*
