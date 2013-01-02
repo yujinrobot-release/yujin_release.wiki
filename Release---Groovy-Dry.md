@@ -17,8 +17,8 @@ Similarly you also have to write a rule for the stack that you want to release. 
 
 ### Upgrading a Release
 
+* [Prerelease](http://packages.ros.org/prerelease/) : really important, you'll lose days of work if you don't do this (and piss Tully off).
 * **Version bump** : update the version number in each stack `CMakeLists.txt`
-* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run (quite broken right now - middle of groovy beta).
 * **Release** : create new versioned release (use the same version number as above).
 
 ```
@@ -26,11 +26,6 @@ rosrelease-legacy zeroconf_avahi_suite 0.1.6 groovy
 ```
 
 This will create a version tag, distro named branch on your repo.
-
-**Specific Issues**
-
-* **ecl_xxx** : needs a version bump in `ecl_build/cmake/ecl_package.cmake`, also versions.dox.
-* **qt_ros** : do not release any new versions of this stack - the last released version was 'dry', i.e. rosbuild. The master branch is now 'wet', i.e. catkinized. We have to wait a bit before we can do catkin releases.
 
 ## References
 
