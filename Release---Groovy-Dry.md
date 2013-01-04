@@ -36,6 +36,7 @@ This will create a version tag, distro named branch on your repo.
 4. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
 5. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
 6. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
+7. [Source Tarballs](https://code.ros.org/svn/release/download/stacks/)
 
 ## Tips
 
