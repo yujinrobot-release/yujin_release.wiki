@@ -78,6 +78,12 @@ Before things even go into shadow-fixed, you can find them on the building repo.
 
 > http://50.28.27.175/repos/building/
 
+### Source Tarballs ###
+
+Can find the packaged source tarballs here.
+
+> https://code.ros.org/svn/release/download/stacks/
+
 ### Status Updates
 
 > http://www.ros.org/debbuild/
