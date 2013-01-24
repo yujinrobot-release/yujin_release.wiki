@@ -7,8 +7,7 @@
 * Make sure your default github branch for the project is named groovy-devel (not master!)
 * Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/tree/master/doc/groovy) for wiki documentation indexing.
 * Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer.
-
-* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
+* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack(s) for a trial run
 
 * Set version, create tag and branch (UPDATE THIS)
 ```
