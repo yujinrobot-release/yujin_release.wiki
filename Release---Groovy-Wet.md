@@ -17,19 +17,7 @@
 ```
 
 * Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the release farm match your bloom builds (TODO: this should probably be pushed till after you bloomed privately).
-* Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release
-* Initialise the repo
-
-```
-> mkdir ~/zeroconf_msgs-release
-> cd ~/zeroconf_msgs-release
-> git init .
-> touch README.md
-> git add README.md
-> git commit -m "first commit message"
-> git remote add origin https://github.com/yujinrobot-release/zeroconf_msgs-release.git
-> git push -u origin master
-```
+* Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release. Make sure you initialise it with a readme to save some work.
 
 * Bloom it
 
