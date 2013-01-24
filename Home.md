@@ -1,6 +1,6 @@
 ## Instructions
 
-* [[Release - Groovy Wet]]
+* [[Release - Groovy Wet]] - catkin stacks.
 * [[Release - Groovy Dry]]
 * [[Release - Fuerte]]
 * [[Rosdep]]
