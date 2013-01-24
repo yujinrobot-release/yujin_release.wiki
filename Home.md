@@ -1,7 +1,7 @@
 ## Instructions
 
-* [[Release - Groovy Dry]]
 * [[Release - Groovy Wet]]
+* [[Release - Groovy Dry]]
 * [[Release - Fuerte]]
 * [[Rosdep]]
 * [[Index]]
