@@ -17,7 +17,7 @@
 ```
 
 * Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the release farm match your bloom builds (TODO: this should probably be pushed till after you bloomed privately).
-* Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release. Make sure you initialise it with a readme to save some work.
+* Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release. Initialise it with a readme to save some work.
 
 * Bloom it
 
