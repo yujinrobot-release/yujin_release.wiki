@@ -4,17 +4,21 @@
 
 ## First Time
 
-* Set version, create tag and branch.
+* Make sure your default github branch for the project is named groovy-devel (not master!)
+* Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/tree/master/doc/groovy) for wiki documentation indexing.
+* Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer.
+
+* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
+
+* Set version, create tag and branch (UPDATE THIS)
 ```
 > cd ~/foo
 > git tag 0.1.7 -m "first catkin release."
 > git push --tags
-> git checkout -b groovy-devel
-> git push origin groovy-devel
 ```
 
-* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
-* Create a new repo at https://github.com/yujinrobot-release named xxx-release
+* Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the release farm match your bloom builds (TODO: this should probably be pushed till after you bloomed privately).
+* Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release
 * Initialise the repo
 
 ```
