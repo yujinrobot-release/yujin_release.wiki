@@ -4,7 +4,7 @@
 
 ## First Time
 
-* If you haven't already, create a groovy-devel branch from master
+* If you haven't already, set your default branch as groovy-devel.
 
 ```
 > git clone https://github.com/robotics-in-concert/rocon_multimaster.git
