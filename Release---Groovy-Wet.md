@@ -1,6 +1,7 @@
 ## Preparations
 
 * Install `python-bloom`
+* Make sure `rosdep`, `rospkg` are up to date.
 
 ## First Time
 
