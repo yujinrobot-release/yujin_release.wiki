@@ -16,9 +16,9 @@
  * ecl-core [0.50.3]
  * ecl-manipulation [0.50.1]
  * ecl-navigation [0.50.2]
- * rocon-app-platform [0.1.1](just pushed)
- * rocon-msgs [0.2.1](just pushed)
- * rocon-multimaster [0.2.2](just pushed)
+ * rocon-app-platform [0.1.1] - just pushed
+ * rocon-msgs [0.2.1] - just pushed
+ * rocon-multimaster [0.2.2] - just pushed
 
 * **Groovy - Dry**
  * ros-groovy-kobuki [0.2.1]
