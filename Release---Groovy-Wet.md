@@ -81,7 +81,7 @@
 
 ```
 > cd zeroconf_msgs-release
-> git checkout debian/ros-groovy-zeroconf_msgs_0.1.8-0_precise
+> git checkout debian/ros-groovy-zeroconf-msgs_0.1.8-0_precise
 > git-buildpackage -uc -us --git-ignore-branch
 ```
 
