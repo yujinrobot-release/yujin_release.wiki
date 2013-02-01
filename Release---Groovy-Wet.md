@@ -26,9 +26,12 @@
 * Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer.
 * [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
 
-* Set version, create tag and branch (UPDATE THIS)
+* Set version and create tag
 ```
-> cd ~/foo
+> cd rocon_msgs
+> catkin_package_version --bump patch
+> git commit -a -m "0.1.7"
+> git push
 > git tag 0.1.7 -m "first catkin release."
 > git push --tags
 ```
