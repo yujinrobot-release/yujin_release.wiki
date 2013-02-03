@@ -9,13 +9,8 @@
 ## Current Stacks
 
 * **Groovy - Wet**
- * zeroconf-msgs [0.2.0]
- * zeroconf-avahi-suite [0.2.1]
- * ecl-tools [0.50.1]
- * ecl-lite [0.50.3]
- * ecl-core [0.50.3]
- * ecl-manipulation [0.50.1]
- * ecl-navigation [0.50.2]
+ * zeroconf-msgs [0.2.0] zeroconf-avahi-suite [0.2.1]
+ * ecl-tools [0.50.1] ecl-lite [0.50.3] ecl-core [0.50.3] ecl-manipulation [0.50.1] ecl-navigation [0.50.2]
  * rocon-msgs [0.2.1]
  * rocon-multimaster [0.2.2]
  * rocon-rqt-plungins [0.2.0]
