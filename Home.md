@@ -8,14 +8,33 @@
 
 ## Current Stacks
 
-* **Groovy - Wet**
- * zeroconf-msgs [0.2.0] zeroconf-avahi-suite [0.2.1]
- * ecl-tools [0.50.1] ecl-lite [0.50.3] ecl-core [0.50.3] ecl-manipulation [0.50.1] ecl-navigation [0.50.2]
- * rocon-msgs [0.2.1]
- * rocon-multimaster [0.2.2]
- * rocon-rqt-plungins [0.2.0]
- * rocon-app-platform [0.1.1]
- * rocon-concert [0.2.0]
+**Groovy - Wet**
+
+<table>
+ <tr>
+   <td>zeroconf-msgs</td><td>0.2.0</td>
+   <td>zeroconf-avahi-suite</td><td>0.2.1</td>
+ </tr>
+ <tr>
+   <td>ecl-tools</td><td>0.50.1</td>
+   <td>ecl-lite</td><td>0.50.3</td>
+   <td>ecl-core</td><td>0.50.3</td>
+ </tr>
+ <tr>
+   <td>ecl-manipulation</td><td>0.50.1</td>
+   <td>ecl-navigation</td><td>0.50.2</td>
+ </tr>
+ <tr>
+   <td>rocon-msgs</td><td>0.2.1</td>
+   <td>rocon-multimaster</td><td>0.2.2</td>
+   <td>rocon-rqt-plungins</td><td>0.2.0</td>
+ </tr>
+ <tr>
+   <td>rocon-app-platform</td><td>0.1.1</td>
+   <td>rocon-concert</td><td>0.2.0</td>
+   <td>rocon-tutorials</td><td>-</td>
+ </tr>
+</table>
 
 * **Groovy - Dry**
  * ros-groovy-kobuki [0.2.1]
