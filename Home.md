@@ -16,16 +16,16 @@
  * ecl-core [0.50.3]
  * ecl-manipulation [0.50.1]
  * ecl-navigation [0.50.2]
- * rocon-app-platform [0.1.1] - just pushed
- * rocon-msgs [0.2.1] - just pushed
- * rocon-multimaster [0.2.2] - just pushed
+ * rocon-msgs [0.2.1]
+ * rocon-multimaster [0.2.2]
+ * rocon-rqt-plungins [0.2.0]
+ * rocon-app-platform [0.1.1]
+ * rocon-concert [0.2.0]
 
 * **Groovy - Dry**
  * ros-groovy-kobuki [0.2.1]
  * ros-groovy-kobuki-msgs [0.2.0]
  * ros-groovy-kobuki-desktop [0.1.2]
- * ros-groovy-rocon-multimaster [0.2.1]
- * ros-groovy-rocon-msgs [0.2.0]
  * ros-groovy-yujin-ocs [0.1.1]
  * turtlebot-create [1.9.0]
  * turtlebot-viz [1.9.1]
