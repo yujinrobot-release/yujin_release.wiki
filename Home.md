@@ -25,13 +25,13 @@
    <td>ecl-navigation</td><td>0.50.2</td>
  </tr>
  <tr>
-   <td>rocon-msgs</td><td>0.2.1</td>
-   <td>rocon-multimaster</td><td>0.2.2</td>
-   <td>rocon-rqt-plungins</td><td>0.2.0</td>
+   <td>rocon-msgs</td><td>0.3.0</td>
+   <td>rocon-multimaster</td><td>0.3.0</td>
+   <td>rocon-rqt-plungins</td><td>0.3.0</td>
  </tr>
  <tr>
-   <td>rocon-app-platform</td><td>0.1.1</td>
-   <td>rocon-concert</td><td>0.2.0</td>
+   <td>rocon-app-platform</td><td>0.3.0</td>
+   <td>rocon-concert</td><td>0.3.0</td>
    <td>rocon-tutorials</td><td>-</td>
  </tr>
 </table>
