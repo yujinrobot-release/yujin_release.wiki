@@ -23,7 +23,7 @@
 ```
 
 * Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/tree/master/doc/groovy) for wiki documentation indexing.
-* Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer.
+* Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer. Once these pull requests have been accepted, you can pre-release.
 * [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
 
 * Set version and create tag
@@ -36,7 +36,6 @@
 > git push --tags
 ```
 
-* Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the release farm match your bloom builds (TODO: this should probably be pushed till after you bloomed privately).
 * Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release. Initialise it with a readme to save some work.
 
 * Bloom it
@@ -48,37 +47,40 @@
 > git push --all && git push --tag
 ```
 
-* Register your package at https://github.com/ros/rosdistro/tree/master/releases
- * Click on groovy-devel.yaml and groovy.yaml, edit, insert ??? and process (immediately spins a pull request).
+* Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the release farm match your bloom builds
 
 ## Version Bump/Rebuild
 
-* If you're doing a code bump, make sure you do the version bump in `package.xml`.
- * If only doing a rebuild, then increment the rebuild number below.
-* New tag and branch (if rebuilding, delete these first, see Troubleshooting section)
+I typically create some scripts which help the process in yujin_release/catkin.
+For your package(s):
+
+ * Create a new folder and copy across the Makefile from one of the other folders.
+ * Replace the name of your stacks in the Makefile.
+ * Get all the sources and make sure they've been configured appropriately.
 
 ```
+> make clone
+> make config
+```
+
+ * You might want to isolate a stack (just use one name in the REPO variable in the Makefile) for the bloom step.
+ * [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
+ * Set version and create tag
+
+```
+> cd rocon_msgs
+> catkin_package_version --bump patch
+> git commit -a -m "0.1.7"
+> git push
 > git tag 0.1.7 -m "first catkin release."
 > git push --tags
-# Delete the old groovy-devel and remake
-> git push origin --delete groovy-devel
-> git checkout -b groovy-devel
-> git push origin groovy-devel
 ```
 
-* [Prerelease](http://packages.ros.org/prerelease/) : submit the stack for a trial run
-* Clone the release repo and bloom it
+ * Bloom it
 
-```
-> git clone https://github.com/yujinrobot-release/zeroconf_msgs-release.git
-> cd zeroconf_msgs-release
-> git bloom-release rosdebian groovy
-# If you're doing a build-rerun only, set the build increment number (e.g. 0.50.0-0, 0.50.0-1)
-# git bloom-release rosdebian -i 1 groovy
-> git push --all && git push --tag
-```
+> make bloom
 
-* Update your repo in [https://github.com/ros/rosdistro/tree/master/releases](rosdistro) in groovy.yaml
+* Update your repo version numbers and package lists in [https://github.com/ros/rosdistro/tree/master/releases](rosdistro) in groovy.yaml
 
 ## Testing
 
