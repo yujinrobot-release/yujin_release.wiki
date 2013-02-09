@@ -34,11 +34,17 @@
    <td>rocon-concert</td><td>0.3.0</td>
    <td>rocon-tutorials</td><td>-</td>
  </tr>
+ <tr>
+   <td>yujin-ocs</td><td>0.2.1</td>
+ </tr>
+ <tr>
+   <td>kobuki-msgs</td><td>0.3.1</td>
+   <td>kobuki</td><td>0.3.1</td>
+ </tr>
 </table>
 
 * **Groovy - Dry**
- * ros-groovy-kobuki [0.2.1]
- * ros-groovy-kobuki-msgs [0.2.0]
+ * ros-groovy-kobuki-description [temporary]
  * ros-groovy-kobuki-desktop [0.1.2]
  * ros-groovy-yujin-ocs [0.1.1]
  * turtlebot-create [1.9.0]
