@@ -46,7 +46,6 @@
 * **Groovy - Dry**
  * ros-groovy-kobuki-description [temporary]
  * ros-groovy-kobuki-desktop [0.1.2]
- * ros-groovy-yujin-ocs [0.1.1]
  * turtlebot-create [1.9.0]
  * turtlebot-viz [1.9.1]
  * turtlebot [1.9.1]
