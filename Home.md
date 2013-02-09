@@ -12,10 +12,6 @@
 
 <table>
  <tr>
-   <td>zeroconf-msgs</td><td>0.2.0</td>
-   <td>zeroconf-avahi-suite</td><td>0.2.1</td>
- </tr>
- <tr>
    <td>ecl-tools</td><td>0.50.1</td>
    <td>ecl-lite</td><td>0.50.3</td>
    <td>ecl-core</td><td>0.50.3</td>
@@ -23,6 +19,10 @@
  <tr>
    <td>ecl-manipulation</td><td>0.50.1</td>
    <td>ecl-navigation</td><td>0.50.2</td>
+ </tr>
+ <tr>
+   <td>kobuki-msgs</td><td>0.3.1</td>
+   <td>kobuki</td><td>0.3.1</td>
  </tr>
  <tr>
    <td>rocon-msgs</td><td>0.3.0</td>
@@ -38,8 +38,8 @@
    <td>yujin-ocs</td><td>0.2.1</td>
  </tr>
  <tr>
-   <td>kobuki-msgs</td><td>0.3.1</td>
-   <td>kobuki</td><td>0.3.1</td>
+   <td>zeroconf-msgs</td><td>0.2.0</td>
+   <td>zeroconf-avahi-suite</td><td>0.2.1</td>
  </tr>
 </table>
 
