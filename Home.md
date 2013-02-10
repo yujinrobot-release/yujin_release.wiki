@@ -44,13 +44,14 @@
 </table>
 
 * **Groovy - Dry**
- * ros-groovy-kobuki-description [temporary]
+ * turtlebot-create [2.0.0]
+ * turtlebot-create-desktop [2.0.0]
+ * ros-groovy-kobuki-description [0.3.0]
  * ros-groovy-kobuki-desktop [0.1.2]
- * turtlebot-create [1.9.0]
  * turtlebot-viz [1.9.1]
  * turtlebot [1.9.1]
- * turtlebot-simulator [1.9.0]
  * turtlebot-apps [1.9.0]
+ * turtlebot-simulator [1.9.0]
 
 * **Fuerte**
  * ros-fuerte-ecl-tools|lite|core|navigation|manipulation [0.44.0]
