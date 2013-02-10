@@ -35,7 +35,7 @@
    <td>rocon-tutorials</td><td>-</td>
  </tr>
  <tr>
-   <td>yujin-ocs</td><td>0.2.1</td>
+   <td>yujin-ocs</td><td>0.2.2</td>
  </tr>
  <tr>
    <td>zeroconf-msgs</td><td>0.2.0</td>
