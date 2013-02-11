@@ -54,14 +54,12 @@
  * turtlebot-simulator [1.9.0]
 
 * **Fuerte**
- * ros-fuerte-ecl-tools|lite|core|navigation|manipulation [0.44.0]
- * ros-fuerte-zeroconf-avahi-suite [0.1.9]
- * ros-fuerte-zeroconf-msgs [0.1.9]
- * ros-fuerte-rocon-multimaster [0.1.8]
- * ros-fuerte-rocon-msgs [0.1.4]
- * ros-groovy-kobuki [0.1.8]
- * ros-groovy-kobuki-msgs [0.1.2]
- * ros-fuerte-qt-ros [0.1.1]
+ * ecl-tools|lite|core|navigation|manipulation [0.44.0]
+ * zeroconf-avahi-suite [0.1.9]
+ * zeroconf-msgs [0.1.9]
+ * rocon-multimaster [0.1.8]
+ * rocon-msgs [0.1.4]
+ * qt-ros [0.1.1]
 
 ## Pending Stacks
 
