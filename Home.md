@@ -10,6 +10,8 @@
 
 **Groovy - Wet**
 
+[kobuki](http://ros.org/wiki/kobuki/ChangeList)
+
 <table>
  <tr>
    <td>ecl-tools</td><td>0.50.1</td>
@@ -21,8 +23,8 @@
    <td>ecl-navigation</td><td>0.50.2</td>
  </tr>
  <tr>
-   <td>kobuki-msgs</td><td>0.3.1</td>
-   <td>[kobuki](http://ros.org/wiki/kobuki/ChangeList)</td><td>0.3.4</td>
+   <td><a href="http://ros.org/wiki/kobuki_msgs/ChangeList">kobuki_msgs</a></td><td>0.3.1</td>
+   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.4</td>
  </tr>
  <tr>
    <td>rocon-msgs</td><td>0.3.0</td>
