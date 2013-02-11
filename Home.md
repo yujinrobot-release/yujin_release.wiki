@@ -10,8 +10,6 @@
 
 **Groovy - Wet**
 
-[kobuki](http://ros.org/wiki/kobuki/ChangeList)
-
 <table>
  <tr>
    <td>ecl-tools</td><td>0.50.1</td>
