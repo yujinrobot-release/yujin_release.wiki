@@ -12,13 +12,13 @@
 
 <table>
  <tr>
-   <td><a href="http://ros.org/wiki/ecl_tools/ChangeList">ecl_tools</a></td><td>0.50.1</td>
-   <td><a href="http://ros.org/wiki/ecl_lite/ChangeList">ecl_lite</a></td><td>0.50.4</td>
-   <td><a href="http://ros.org/wiki/ecl_core/ChangeList">ecl_core</a></td><td>0.50.4</td>
+   <td><a href="http://ros.org/wiki/ecl_tools/ChangeList">ecl_tools</a></td><td>0.50.2</td>
+   <td><a href="http://ros.org/wiki/ecl_lite/ChangeList">ecl_lite</a></td><td>0.50.5</td>
+   <td><a href="http://ros.org/wiki/ecl_core/ChangeList">ecl_core</a></td><td>0.50.5</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/ecl_manipulation/ChangeList">ecl_manipulation</a></td><td>0.50.1</td>
-   <td><a href="http://ros.org/wiki/ecl_navigation/ChangeList">ecl_navigation</a></td><td>0.50.2</td>
+   <td><a href="http://ros.org/wiki/ecl_manipulation/ChangeList">ecl_manipulation</a></td><td>0.50.2</td>
+   <td><a href="http://ros.org/wiki/ecl_navigation/ChangeList">ecl_navigation</a></td><td>0.50.3</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/kobuki_msgs/ChangeList">kobuki_msgs</a></td><td>0.3.1</td>
