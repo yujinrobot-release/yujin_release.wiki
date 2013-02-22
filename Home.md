@@ -22,7 +22,7 @@
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/kobuki_msgs/ChangeList">kobuki_msgs</a></td><td>0.3.1</td>
-   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.4</td>
+   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.5</td>
  </tr>
  <tr>
    <td>rocon-msgs</td><td>0.3.0</td>
