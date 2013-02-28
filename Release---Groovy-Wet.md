@@ -60,7 +60,6 @@ For your package(s):
 
 ```
 > make clone
-> make config
 ```
 
  * You might want to isolate a stack (just use one name in the REPO variable in the Makefile) for the bloom step.
