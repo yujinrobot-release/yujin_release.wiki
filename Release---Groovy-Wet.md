@@ -44,8 +44,7 @@ Then just follow the [official instructions](http://ros.org/wiki/bloom/Tutorials
 
  * Set the repository name exactly to your repo name (e.g. 'kobuki'), not 'upstream' - convenience thing only.
  * Upstream URI is your source repository uri (e.g. https://github.com/yujinrobot/kobuki)
- * Use auto
- * When using auto, make sure the upstream development branch is correct (e.g. groovy-devel)
+ * Use auto and make sure the upstream development branch is correct (e.g. groovy-devel)
 
 Test it with a release, and then push everything in the release repo as the instructions say.
 
