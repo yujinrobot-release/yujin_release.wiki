@@ -90,8 +90,6 @@ TODO Update this to use catkin_prepare_release
 
 ## References
 
-TODO : add 
-
 1. [Bloom](http://ros-infrastructure.github.com/bloom/) - wet instructions
 2. [Bloom First Release Instructions](http://ros.org/wiki/bloom/Tutorials/FirstTimeRelease)
 3. [Bloom Release Instructions](http://ros.org/wiki/bloom/Tutorials/ReleaseCatkinPackage)
