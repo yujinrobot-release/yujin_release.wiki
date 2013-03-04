@@ -22,29 +22,35 @@
 > git push origin --delete master
 ```
 
-* Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/tree/master/doc/groovy) for wiki documentation indexing.
-* Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer. Once these pull requests have been accepted, you can pre-release.
-* [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
-
 * Set version and create tag
 ```
 > cd rocon_msgs
 > catkin_package_version --bump patch
-> git commit -a -m "0.1.7"
+> git commit -a -m "0.1.1"
 > git push
-> git tag 0.1.7 -m "first catkin release."
+> git tag 0.1.1 -m "first catkin release."
 > git push --tags
 ```
 
+* Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/tree/master/doc/groovy) for wiki documentation indexing.
+* Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer. Once these pull requests have been accepted, you can pre-release.
+* [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
+
+Now to start releasing, i.e. **blooming**.
+
 * Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release. Initialise it with a readme to save some work.
 
-* Bloom it
+Then just follow the [official instructions](http://ros.org/wiki/bloom/Tutorials/FirstTimeRelease). Important points when you create a new track (git-bloom-config):
+
+ * Set the repository name exactly to your repo name (e.g. 'kobuki'), not 'upstream' - convenience thing only.
+ * Upstream URI is your source repository uri (e.g. https://github.com/yujinrobot/kobuki)
+ * Use auto
+ * When using auto, make sure the upstream development branch is correct (e.g. groovy-devel)
+
+Test it with a release, and then push everything in the release repo as the instructions say.
 
 ```
-> cd zeroconf_msgs-release
-> git bloom-config https://github.com/stonier/zeroconf_msgs.git git groovy-devel
-> git bloom-release rosdebian groovy
-> git push --all && git push --tag
+> git push --all && git push --tags
 ```
 
 * Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the release farm match your bloom builds
