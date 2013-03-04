@@ -53,7 +53,7 @@ Test it with a release, and then push everything in the release repo as the inst
 > git push --all && git push --tags
 ```
 
-* Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the release farm match your bloom builds
+* Add info to rosdistro's [groovy.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml), the build farm will then start automatically making releases for you.
 
 ## Version Bump/Rebuild
 
