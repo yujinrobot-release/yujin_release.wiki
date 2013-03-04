@@ -71,6 +71,8 @@ For your package(s):
  * [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
  * Set version and create tag
 
+TODO Update this to use catkin_prepare_release
+
 ```
 > cd rocon_msgs
 > catkin_package_version --bump patch
@@ -86,20 +88,16 @@ For your package(s):
 
 * Update your repo version numbers and package lists in [https://github.com/ros/rosdistro/tree/master/releases](rosdistro) in groovy.yaml
 
-## Testing
-
-```
-> cd zeroconf_msgs-release
-> git checkout debian/ros-groovy-zeroconf-msgs_0.1.8-0_precise
-> git-buildpackage -uc -us --git-ignore-branch
-```
-
 ## References
 
+TODO : add 
+
 1. [Bloom](http://ros-infrastructure.github.com/bloom/) - wet instructions
-2. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
-3. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
-4. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
+2. [Bloom First Release Instructions](http://ros.org/wiki/bloom/Tutorials/FirstTimeRelease)
+3. [Bloom Release Instructions](http://ros.org/wiki/bloom/Tutorials/ReleaseCatkinPackage)
+4. [Jenkins](http://jenkins.willowgarage.com:8080) - wet builds
+5. [DebBuild List](http://www.ros.org/debbuild/) - list of current build status'.
+6. [Build System SIG](https://groups.google.com/forum/?fromgroups=#!forum/ros-sig-buildsystem)
 
 **Specific Issues**
 
