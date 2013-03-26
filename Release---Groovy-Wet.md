@@ -5,23 +5,7 @@
 
 ## First Time
 
-* If you haven't already, set your default branch as groovy-devel.
-
-```
-> git clone https://github.com/robotics-in-concert/rocon_multimaster.git
-> cd rocon_multimaster
-> git checkout -b groovy-devel
-> git push origin groovy-devel
-```
-
-* Set it as your default on the github web page (in the Settings tab)
-* Delete the master branch
-
-```
-> git branch -d master
-> git push origin --delete master
-```
-
+* Make sure you are working from a 'groovy-devel' branch (not master). This is easier and ros convention.
 * Set version and create tag
 ```
 > cd rocon_msgs
