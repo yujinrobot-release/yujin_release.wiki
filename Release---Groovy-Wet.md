@@ -6,6 +6,9 @@
 ## First Time
 
 * Make sure you are working from a 'groovy-devel' branch (not master). This is easier and ros convention.
+* Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/tree/master/doc/groovy) for wiki documentation indexing.
+* Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer. Once these pull requests have been accepted, you can pre-release.
+* [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
 * Set version and create tag
 ```
 > cd rocon_msgs
@@ -15,10 +18,6 @@
 > git tag 0.1.1 -m "first catkin release."
 > git push --tags
 ```
-
-* Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/tree/master/doc/groovy) for wiki documentation indexing.
-* Add the git url to rosdistro's [groovy-devel.yaml](https://github.com/ros/rosdistro/blob/master/releases/groovy-devel.yaml) - this helps the prerelease indexer. Once these pull requests have been accepted, you can pre-release.
-* [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
 
 Now to start releasing, i.e. **blooming**.
 
