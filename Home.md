@@ -26,13 +26,13 @@
  </tr>
  <tr>
    <td>rocon-msgs</td><td>0.3.0</td>
-   <td>rocon-multimaster</td><td>0.3.0</td>
-   <td>rocon-rqt-plungins</td><td>0.3.0</td>
+   <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td><td>0.3.0</td>
+   <td><a href="http://ros.org/wiki/rocon_rqt_plugins/ChangeList">rocon-rqt-plungins</a></td><td>0.3.1</td>
  </tr>
  <tr>
-   <td>rocon-app-platform</td><td>0.3.0</td>
-   <td>rocon-concert</td><td>0.3.0</td>
-   <td>rocon-tutorials</td><td>-</td>
+   <td><a href="http://ros.org/wiki/rocon_app_platform/ChangeList">rocon-app-platform</a></td><td>0.3.0</td>
+   <td><a href="http://ros.org/wiki/rocon_concert/ChangeList">rocon-concert</a></td><td>0.3.0</td>
+   <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td>0.3.5</td>
  </tr>
  <tr>
    <td>yujin-ocs</td><td>0.2.2</td>
