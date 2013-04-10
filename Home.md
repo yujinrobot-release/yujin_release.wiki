@@ -25,7 +25,7 @@
    <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.5</td>
  </tr>
  <tr>
-   <td>rocon-msgs</td><td>0.3.0</td>
+   <td><a href="http://ros.org/wiki/rocon_msgs/ChangeList">rocon-msgs</a></td><td>0.3.0</td>
    <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td><td>0.3.0</td>
    <td><a href="http://ros.org/wiki/rocon_rqt_plugins/ChangeList">rocon-rqt-plungins</a></td><td>0.3.1</td>
  </tr>
