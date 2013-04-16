@@ -22,7 +22,7 @@
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/kobuki_msgs/ChangeList">kobuki_msgs</a></td><td>0.3.1</td>
-   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.5</td>
+   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.7</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/rocon_msgs/ChangeList">rocon-msgs</a></td><td>0.3.0</td>
@@ -35,7 +35,7 @@
    <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td>0.3.5</td>
  </tr>
  <tr>
-   <td>yujin-ocs</td><td>0.2.2</td>
+   <td><a href="http://ros.org/wiki/yujin_ocs/ChangeList">yujin-ocs</a></td><td>0.2.3</td>
  </tr>
  <tr>
    <td>zeroconf-msgs</td><td>0.2.0</td>
