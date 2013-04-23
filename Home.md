@@ -50,7 +50,7 @@
  * [kobuki-desktop](http://ros.org/wiki/kobuki_desktop/ChangeList) [0.1.6]
  * turtlebot-viz [1.9.1]
  * turtlebot [1.9.1]
- * turtlebot-apps [1.9.0]
+ * [turtlebot-apps](http://ros.org/wiki/turtlebot_apps/ChangeList) [2.0.2]
  * turtlebot-simulator [1.9.0]
 
 * **Fuerte**
