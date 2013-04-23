@@ -47,7 +47,7 @@
  * turtlebot-create [2.0.0]
  * turtlebot-create-desktop [2.0.0]
  * kobuki-description [0.3.0]
- * [kobuki-desktop](http://ros.org/wiki/kobuki_desktop/ChangeList) [0.1.5]
+ * [kobuki-desktop](http://ros.org/wiki/kobuki_desktop/ChangeList) [0.1.6]
  * turtlebot-viz [1.9.1]
  * turtlebot [1.9.1]
  * turtlebot-apps [1.9.0]
