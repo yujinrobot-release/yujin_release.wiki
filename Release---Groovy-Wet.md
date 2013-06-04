@@ -69,7 +69,7 @@ TODO Update this to use catkin_prepare_release
 
 > make bloom
 
-* Update your repo version numbers and package lists in [https://github.com/ros/rosdistro/tree/master/releases](rosdistro) in groovy.yaml
+* Update your repo version numbers and package lists in [rosdistro groovy](https://github.com/ros/rosdistro/blob/master/groovy/release.yaml) or [rosdistro hydro](https://github.com/ros/rosdistro/blob/master/hydro/release.yaml).
 
 ## References
 
