@@ -38,8 +38,8 @@
    <td><a href="http://ros.org/wiki/yujin_ocs/ChangeList">yujin-ocs</a></td><td>0.2.3</td>
  </tr>
  <tr>
-   <td>zeroconf-msgs</td><td>0.2.0</td>
-   <td>zeroconf-avahi-suite</td><td>0.2.1</td>
+   <td><a href="http://ros.org/wiki/zeroconf_msgs/ChangeList">zeroconf-msgs</td><td>0.2.1</td>
+   <td><a href="http://ros.org/wiki/zeroconf_avahi_suite/ChangeList">zeroconf-avahi-suite</a></td><td>0.2.3</td>
  </tr>
 </table>
 
