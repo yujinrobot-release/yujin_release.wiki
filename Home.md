@@ -59,6 +59,7 @@
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/yujin_ocs/ChangeList">yujin-ocs</a></td><td>0.2.3</td>
+   <td><a href="http://ros.org/wiki/yujin_maps/ChangeList">yujin-maps</a></td><td>0.1.0</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/zeroconf_msgs/ChangeList">zeroconf-msgs</td><td>0.2.1</td>
