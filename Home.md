@@ -28,6 +28,9 @@
    <td><a href="http://ros.org/wiki/rocon_concert/ChangeList">rocon-concert</a></td><td>0.5.2</td>
    <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td></td>
  </tr>
+ <tr>
+   <td><a href="http://ros.org/wiki/yujin_maps/ChangeList">yujin-maps</a></td><td>0.1.0</td>
+ </tr>
 
 </table>
 
