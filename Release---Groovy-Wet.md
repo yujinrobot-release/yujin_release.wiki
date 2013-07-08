@@ -7,7 +7,7 @@
 
 * Make sure you are working from a 'groovy-devel' branch (not master). This is easier and ros convention.
 * Add a rosinstall for your repos to rosdistro's [doc](https://github.com/ros/rosdistro/blob/master/groovy/doc.yaml) for wiki documentation indexing.
-* Add package details to rosdistro's [groovy/release.yaml](https://github.com/ros/rosdistro/blob/master/groovy/release.yaml) with version set to null - this helps the prerelease indexer. Once these pull requests have been accepted, you can pre-release.
+* Add package details to rosdistro's [groovy/release.yaml](https://github.com/ros/rosdistro/blob/master/groovy/release.yaml) without the line about the version - this helps the prerelease indexer. Once these pull requests have been accepted, you can pre-release.
 * [Prerelease](http://packages.ros.org/web/prerelease/create_job/groovy) : submit the stack(s) for a trial run
 * Set version and create tag
 ```
