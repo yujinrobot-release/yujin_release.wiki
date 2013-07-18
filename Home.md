@@ -26,7 +26,7 @@
  <tr>
    <td><a href="http://ros.org/wiki/rocon_app_platform/ChangeList">rocon-app-platform</a></td><td>0.5.2</td>
    <td><a href="http://ros.org/wiki/rocon_concert/ChangeList">rocon-concert</a></td><td>0.5.3</td>
-   <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td></td>
+   <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td>0.5.4</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/yujin_ocs/ChangeList">yujin-ocs</a></td><td>0.3.0</td>
