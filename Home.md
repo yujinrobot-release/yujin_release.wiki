@@ -36,7 +36,7 @@
  <tr>
    <td><a href="http://ros.org/wiki/rocon/ChangeList">rocon</a></td><td>0.5.3</td>
    <td><a href="http://ros.org/wiki/rocon_msgs/ChangeList">rocon-msgs</a></td><td>0.5.2</td>
-   <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td>  <td>0.5.3</td>
+   <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td>  <td>0.5.4</td>
    <td><a href="http://ros.org/wiki/rocon_rqt_plugins/ChangeList">rocon-rqt-plungins</a></td><td>0.5.2</td>
  </tr>
  <tr>
