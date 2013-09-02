@@ -34,15 +34,15 @@
    <td><a href="http://ros.org/wiki/turtlebot_simulator/ChangeList">turtlebot_simulator</a></td><td>2.0.0</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/rocon/ChangeList">rocon</a></td><td>0.5.3</td>
-   <td><a href="http://ros.org/wiki/rocon_msgs/ChangeList">rocon-msgs</a></td><td>0.5.2</td>
-   <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td>  <td>0.5.5</td>
-   <td><a href="http://ros.org/wiki/rocon_rqt_plugins/ChangeList">rocon-rqt-plungins</a></td><td>0.5.2</td>
+   <td><a href="http://ros.org/wiki/rocon/ChangeList">rocon</a></td><td>0.6.0</td>
+   <td><a href="http://ros.org/wiki/rocon_msgs/ChangeList">rocon-msgs</a></td><td>0.6.1</td>
+   <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td>  <td>0.6.0</td>
+   <td><a href="http://ros.org/wiki/rocon_rqt_plugins/ChangeList">rocon-rqt-plungins</a></td><td>0.5.3</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/rocon_app_platform/ChangeList">rocon-app-platform</a></td><td>0.5.4</td>
-   <td><a href="http://ros.org/wiki/rocon_concert/ChangeList">rocon-concert</a></td><td>0.5.4</td>
-   <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td>0.5.5</td>
+   <td><a href="http://ros.org/wiki/rocon_concert/ChangeList">rocon-concert</a></td><td>0.5.5</td>
+   <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td>0.5.6</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/yujin_ocs/ChangeList">yujin-ocs</a></td><td>0.3.0</td>
