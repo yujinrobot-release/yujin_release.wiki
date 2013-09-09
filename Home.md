@@ -27,7 +27,7 @@
  <tr>
    <td><a href="http://ros.org/wiki/turtlebot">turtlebot</a></td><td>2.2.0</td>
    <td><a href="http://ros.org/wiki/turtlebot_apps">turtlebot_apps</a></td><td>2.2.0</td>
-   <td><a href="http://ros.org/wiki/turtlebot_rviz">turtlebot_viz</a></td><td>2.2.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot_viz">turtlebot_viz</a></td><td>2.2.0</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/turtlebot_create">turtlebot_create</a></td><td>2.2.0</td>
