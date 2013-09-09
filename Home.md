@@ -27,7 +27,7 @@
  <tr>
    <td><a href="http://ros.org/wiki/turtlebot">turtlebot</a></td><td>2.2.0</td>
    <td><a href="http://ros.org/wiki/turtlebot_apps">turtlebot_apps</a></td><td>2.2.0</td>
-   <td><a href="http://ros.org/wiki/turtlebot_rviz">turtlebot_rviz</a></td><td>2.2.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot_rviz">turtlebot_viz</a></td><td>2.2.0</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/turtlebot_create">turtlebot_create</a></td><td>2.2.0</td>
@@ -47,7 +47,7 @@
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/yujin_ocs">yujin-ocs</a></td><td>0.4.0</td>
-   <td><a href="http://ros.org/wiki/yujin_maps/ChangeList">yujin-maps</a></td><td>0.1.0</td>
+   <td><a href="http://ros.org/wiki/yujin_maps">yujin-maps</a></td><td>0.1.0</td>
  </tr>
 
 </table>
@@ -66,7 +66,7 @@
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/kobuki_msgs/ChangeList">kobuki_msgs</a></td><td>0.3.1</td>
-   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.9-2</td>
+   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.3.9</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/rocon_msgs/ChangeList">rocon-msgs</a></td><td>0.5.0</td>
