@@ -12,7 +12,7 @@
 
 <table>
  <tr>
-   <td><a href="http://ros.org/wiki/rosjava_tools/ChangeList">rosjava_tools</a></td><td>0.1.3</td>
+   <td><a href="http://ros.org/wiki/rosjava_tools">rosjava_tools</a></td><td>0.1.12</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/zeroconf_msgs/ChangeList">zeroconf-msgs</td><td>0.2.1</td>
@@ -37,7 +37,7 @@
  <tr>
    <td><a href="http://ros.org/wiki/rocon/ChangeList">rocon</a></td><td>0.6.0</td>
    <td><a href="http://ros.org/wiki/rocon_msgs/ChangeList">rocon-msgs</a></td><td>0.6.1</td>
-   <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td>  <td>0.6.0</td>
+   <td><a href="http://ros.org/wiki/rocon_multimaster/ChangeList">rocon-multimaster</a></td><td>0.6.0</td>
    <td><a href="http://ros.org/wiki/rocon_rqt_plugins/ChangeList">rocon-rqt-plungins</a></td><td>0.5.3</td>
  </tr>
  <tr>
