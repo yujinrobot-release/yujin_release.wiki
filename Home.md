@@ -19,19 +19,20 @@
    <td><a href="http://ros.org/wiki/zeroconf_avahi_suite/ChangeList">zeroconf-avahi-suite</a></td><td>0.2.3</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/kobuki/ChangeList">kobuki</a></td><td>0.4.0</td>
-   <td><a href="http://ros.org/wiki/kobuki_msgs/ChangeList">kobuki_msgs</a></td><td>0.4.0</td>
-   <td><a href="http://ros.org/wiki/kobuki_desktop/ChangeList">kobuki_desktop</a></td><td>0.2.0</td>
+   <td><a href="http://ros.org/wiki/kobuki">kobuki</a></td><td>0.5.4</td>
+   <td><a href="http://ros.org/wiki/kobuki_core">kobuki_core</a></td><td>0.5.3</td>
+   <td><a href="http://ros.org/wiki/kobuki_msgs">kobuki_msgs</a></td><td>0.5.0</td>
+   <td><a href="http://ros.org/wiki/kobuki_desktop">kobuki_desktop</a></td><td>0.3.0</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/turtlebot/ChangeList">turtlebot</a></td><td>2.1.0</td>
-   <td><a href="http://ros.org/wiki/turtlebot_apps/ChangeList">turtlebot_apps</a></td><td>2.1.0</td>
-   <td><a href="http://ros.org/wiki/turtlebot_rviz/ChangeList">turtlebot_rviz</a></td><td>2.1.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot">turtlebot</a></td><td>2.2.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot_apps">turtlebot_apps</a></td><td>2.2.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot_rviz">turtlebot_rviz</a></td><td>2.2.0</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/turtlebot_create/ChangeList">turtlebot_create</a></td><td>2.1.0</td>
-   <td><a href="http://ros.org/wiki/turtlebot_create_desktop/ChangeList">turtlebot_create_desktop</a></td><td>2.1.0</td>
-   <td><a href="http://ros.org/wiki/turtlebot_simulator/ChangeList">turtlebot_simulator</a></td><td>2.0.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot_create">turtlebot_create</a></td><td>2.2.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot_create_desktop">turtlebot_create_desktop</a></td><td>2.2.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot_simulator">turtlebot_simulator</a></td><td>2.1.0</td>
  </tr>
  <tr>
    <td><a href="http://ros.org/wiki/rocon/ChangeList">rocon</a></td><td>0.6.0</td>
@@ -45,7 +46,7 @@
    <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td>0.5.6</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/yujin_ocs/ChangeList">yujin-ocs</a></td><td>0.3.0</td>
+   <td><a href="http://ros.org/wiki/yujin_ocs">yujin-ocs</a></td><td>0.4.0</td>
    <td><a href="http://ros.org/wiki/yujin_maps/ChangeList">yujin-maps</a></td><td>0.1.0</td>
  </tr>
 
