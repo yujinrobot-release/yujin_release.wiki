@@ -1,7 +1,8 @@
 ## Preparations
 
 ```
-sudo apt-get install python-bloom python-rosdep python-rospkg`.
+sudo apt-get install python-bloom python-rosdep python-rospkg
+```
 
 ## First Time
 
