@@ -1,5 +1,6 @@
 ## Instructions
 
+* [[Release - Hydro]]
 * [[Release - Groovy Wet]] - catkin stacks.
 * [[Release - Groovy Dry]]
 * [[Release - Fuerte]]
