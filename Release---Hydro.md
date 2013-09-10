@@ -19,5 +19,19 @@ $ catkin_prepare_release --bump=patch
 
 **Bloom Release Repo**
 
+Example below is for rocon_multimaster:
+
 * Create a new repo at https://github.com/yujinrobot-release named rocon_multimaster-release. 
 * Initialise it with a readme to save some work.
+```
+$ git clone https://github.com/yujinrobot-release/rocon_multimaster-release
+$ cd rocon_multimaster-release
+$ git-bloom-config new hydro; git push --all; git push --tags
+```
+The configuration process will ask you a few questions, make sure you:
+
+* Set *Repository Name* to your repo name (e.g. `rocon_multimaster`)
+* Set *Upstream repository URI* to your code repo (e.g. `https://github.com/robotics-in-concert/rocon_multimaster.git`)
+* Set *Upstream Devel Branch* to the branch you are releasing from (e.g. `hydro-devel` or `hydro`)
+* Set *ROS Distro* to hydro.
+* Set *Release Repository Push URI* to `https://github.com/yujinrobot/rocon_multimaster-release.git`.
