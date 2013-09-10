@@ -17,7 +17,7 @@ $ catkin_tag_changelog
 $ catkin_prepare_release --bump=patch
 ```
 
-**Bloom Release Repo**
+**Bloom Config Repo**
 
 Example below is for rocon_multimaster:
 
@@ -26,7 +26,7 @@ Example below is for rocon_multimaster:
 ```
 $ git clone https://github.com/yujinrobot-release/rocon_multimaster-release
 $ cd rocon_multimaster-release
-$ git-bloom-config new hydro; git push --all; git push --tags
+$ git-bloom-config new hydro
 ```
 The configuration process will ask you a few questions, make sure you:
 
@@ -35,3 +35,6 @@ The configuration process will ask you a few questions, make sure you:
 * Set *Upstream Devel Branch* to the branch you are releasing from (e.g. `hydro-devel` or `hydro`)
 * Set *ROS Distro* to hydro.
 * Set *Release Repository Push URI* to `https://github.com/yujinrobot/rocon_multimaster-release.git`.
+```
+$ git push --all; git push --tags
+```
