@@ -38,3 +38,10 @@ The configuration process will ask you a few questions, make sure you:
 ```
 $ git push --all; git push --tags
 ```
+* Make a manual pull request to https://github.com/ros/rosdistro/blob/master/hydro/release.yaml
+** Add your repo, but leave out the version tag for now.
+* Make a manual pull request to https://github.com/ros/rosdistro/blob/master/hydro/doc.yaml
+
+Once the pull requests are accepted:
+
+* Do a [pre-release](http://packages.ros.org/web/prerelease/create_job/hydro)
