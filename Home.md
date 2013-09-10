@@ -1,7 +1,7 @@
 ## Instructions
 
 * [[Release - Hydro]]
-* [[Release Hydro First Time|Release - Hydro First Time]]
+* [[Release - Hydro First Time]]
 * [[Release - Groovy Wet]] - catkin stacks.
 * [[Release - Groovy Dry]]
 * [[Release - Fuerte]]
