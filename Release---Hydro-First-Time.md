@@ -52,8 +52,10 @@ $ git clone https://github.com/robotics-in-concert rocon_multimaster
 $ bloom-release --track hydro --rosdistro hydro rocon_multimaster
 ```
 
-* Do not make a pull request when you're done, you need to leave that version set to null.
+* STOP at the point it asks you to make a pull request to rosdistro.
 * Do a [pre-release](http://packages.ros.org/web/prerelease/create_job/hydro)
+* If the pre-release succeeds, pull request to rosdistro
+ * Or say 'n', fix and repeat.
 
 ### Update RosDistro
 
