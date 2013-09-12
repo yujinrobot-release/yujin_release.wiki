@@ -42,7 +42,7 @@ $ git push --all; git push --tags
 ### Sending Details to Rosdistro
 
 * Make a manual pull request to https://github.com/ros/rosdistro/blob/master/hydro/release.yaml
-** Add your repo, but leave out the version tag for now.
+ * Add your repo, but leave out the version tag for now.
 * Make a manual pull request to https://github.com/ros/rosdistro/blob/master/hydro/doc.yaml
 
 Once the pull requests are accepted:
