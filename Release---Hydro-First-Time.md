@@ -45,6 +45,17 @@ $ git push --all; git push --tags
  * Add your repo, but leave out the version tag for now.
 * Make a manual pull request to https://github.com/ros/rosdistro/blob/master/hydro/doc.yaml
 
-Once the pull requests are accepted:
+### Bloom Release
 
+```
+$ git clone https://github.com/robotics-in-concert rocon_multimaster
+$ bloom-release --track hydro --rosdistro hydro rocon_multimaster
+```
+
+* Do not make a pull request when you're done, you need to leave that version set to null.
 * Do a [pre-release](http://packages.ros.org/web/prerelease/create_job/hydro)
+
+### Update RosDistro
+
+* Update the version field on rosdistro for your package with a pull request.
+Once the pull requests are accepted:
