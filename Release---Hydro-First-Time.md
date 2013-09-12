@@ -30,11 +30,11 @@ $ git-bloom-config new hydro
 ```
 The configuration process will ask you a few questions, make sure you:
 
-* Set *Repository Name* to your repo name (e.g. `rocon_multimaster`)
-* Set *Upstream repository URI* to your code repo (e.g. `https://github.com/robotics-in-concert/rocon_multimaster.git`)
-* Set *Upstream Devel Branch* to the branch you are releasing from (e.g. `hydro-devel` or `hydro`)
-* Set *ROS Distro* to hydro.
-* Set *Release Repository Push URI* to `https://github.com/yujinrobot/rocon_multimaster-release.git`.
+* Set Repository Name to your repo name (e.g. `rocon_multimaster`)
+* Set Upstream repository URI to your code repo (e.g. `https://github.com/robotics-in-concert/rocon_multimaster.git`)
+* Set Upstream Devel Branch to the branch you are releasing from (e.g. `hydro-devel` or `hydro`)
+* Set ROS Distro to hydro.
+* Set Release Repository Push URI to `https://github.com/yujinrobot/rocon_multimaster-release.git`.
 ```
 $ git push --all; git push --tags
 ```
