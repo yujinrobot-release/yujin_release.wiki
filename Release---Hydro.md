@@ -12,4 +12,12 @@ $ catkin_tag_changelog
 $ catkin_prepare_release --bump=patch
 ```
 
-TODO
+
+### Bloom Release
+
+This example is for rocon_multimaster
+
+```
+$ git clone https://github.com/robotics-in-concert rocon_multimaster
+$ bloom-release --track hydro --rosdistro hydro rocon_multimaster
+```
