@@ -14,6 +14,7 @@ sudo apt-get install python-bloom python-rosdep python-rospkg
 $ catkin_generate_changelog
 # Do some cleanup, then get it ready with the next tagged number
 $ catkin_tag_changelog
+# Commit and push your changes
 $ catkin_prepare_release --bump=patch
 ```
 
