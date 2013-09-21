@@ -2,6 +2,7 @@
 
 * [[Release - Hydro]]
 * [[Release - Hydro First Time]]
+* [[Release - Hydro Local Pre-Release & Debs]]
 * [[Release - Groovy Wet]] - catkin stacks.
 * [[Release - Groovy Dry]]
 * [[Release - Fuerte]]
