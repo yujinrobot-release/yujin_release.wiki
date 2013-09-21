@@ -1,6 +1,7 @@
-### Background Information
+### Links & Resources
 
 * [[Release - Hydro First Time]]
+* [[http://www.ros.org/debbuild/hydro.html|DebBuild List]]
 
 ### Stack Preparation
 
