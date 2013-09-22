@@ -1,7 +1,7 @@
 ## Instructions
 
 * [[Hydro :: Release|Release - Hydro]]
-* [[Release - Hydro First Time]]
+* [[Hydro :: First Time Release|Release - Hydro First Time]]
 * [[Hydro :: Local Builds]] - doing prereleases and package building locally.
 * [[Release - Groovy Wet]] - catkin stacks.
 * [[Release - Groovy Dry]]
