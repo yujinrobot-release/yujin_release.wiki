@@ -3,9 +3,9 @@
 * [[Hydro :: Release|Release - Hydro]]
 * [[Hydro :: First Time Release|Release - Hydro First Time]]
 * [[Hydro :: Local Builds]] - doing prereleases and package building locally.
-* [[Release - Groovy Wet]] - catkin stacks.
-* [[Release - Groovy Dry]]
-* [[Release - Fuerte]]
+* [[Groovy :: Wet Release|Release - Groovy Wet]] - catkin stacks.
+* [[Groovy :: Dry Release|Release - Groovy Dry]]
+* [[Fuerte :: Release|Release - Fuerte]]
 * [[Rosdep]]
 * [[Index]]
 
