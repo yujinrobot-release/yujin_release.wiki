@@ -8,6 +8,19 @@
 sudo apt-get install python-bloom python-rosdep python-rospkg
 ```
 
+### PreRelease Preparation
+
+You need to do a bit of preparation to sign your source repository up for doing pre-releases.
+
+* Add your source repository to rosdistro's [source.yaml](https://github.com/ros/rosdistro/blob/master/hydro/source.yaml)
+
+Make sure you add the branch name ('version' key) that you're working from. This will usually be hydro or hydro-devel.
+
+* Do the [pre-release](http://packages.ros.org/web/prerelease/create_job/hydro).
+ * Use the 'devel' option, not 'latest'
+
+Fix any bugs that show up and pre-release till you get it right. You might also like to do a `catkin_make_isolated` build locally as that sometimes highlights errors that hide when compiling every package collectively.
+
 ### Stack Preparation
 
 ```
@@ -52,11 +65,6 @@ $ git push --all; git push --tags
 $ git clone https://github.com/robotics-in-concert rocon_multimaster
 $ bloom-release --track hydro --rosdistro hydro rocon_multimaster
 ```
-
-* STOP at the point it asks you to make a pull request to rosdistro.
-* Do a [pre-release](http://packages.ros.org/web/prerelease/create_job/hydro)
-* If the pre-release succeeds, pull request to rosdistro
- * Or say 'n', fix and repeat.
 
 ### Update RosDistro
 
