@@ -3,6 +3,12 @@
 * [[Release - Hydro First Time]]
 * [DebBuild List](http://www.ros.org/debbuild/hydro.html)
 
+### Pre-Release
+
+* Do a [pre-release](http://packages.ros.org/web/prerelease/create_job/hydro)
+
+Use the 'devel' option so that it runs from your latest sources (you will typically want to be doing this). Alternatively, use 'latest' or a version number to run off a saved release inside your release repo. 
+
 ### Stack Preparation
 
 ```
