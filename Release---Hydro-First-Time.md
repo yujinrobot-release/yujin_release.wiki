@@ -60,4 +60,6 @@ $ git clone https://github.com/robotics-in-concert rocon_multimaster
 $ bloom-release --track hydro --rosdistro hydro rocon_multimaster
 ```
 
-The first time you do this it will have no release information in rosdistro, so it will ask you for the release repo, i.e. here ``https://github.com/yujinrobot-release/rocon_multimaster-release.git`. When it finishes the bloom process it will send a pull request to rosdistro.
+The first time you do this it will have no release information in rosdistro, so it will ask you for the release repo, i.e. here ``https://github.com/yujinrobot-release/rocon_multimaster-release.git`. 
+
+When it finishes the bloom process it will send a pull request to rosdistro with updated information.
