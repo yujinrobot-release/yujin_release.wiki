@@ -48,16 +48,10 @@ The configuration process will ask you a few questions, make sure you:
 * Set Upstream repository URI to your code repo (e.g. `https://github.com/robotics-in-concert/rocon_multimaster.git`)
 * Set Upstream Devel Branch to the branch you are releasing from (e.g. `hydro-devel` or `hydro`)
 * Set ROS Distro to hydro.
-* Set Release Repository Push URI to `https://github.com/yujinrobot/rocon_multimaster-release.git`.
+* Set Release Repository Push URI to `https://github.com/yujinrobot-release/rocon_multimaster-release.git`.
 ```
 $ git push --all; git push --tags
 ```
-
-### Sending Details to Rosdistro
-
-* Make a manual pull request to https://github.com/ros/rosdistro/blob/master/hydro/release.yaml
- * Add your repo, but leave out the version tag for now.
-* Make a manual pull request to https://github.com/ros/rosdistro/blob/master/hydro/doc.yaml
 
 ### Bloom Release
 
@@ -66,7 +60,4 @@ $ git clone https://github.com/robotics-in-concert rocon_multimaster
 $ bloom-release --track hydro --rosdistro hydro rocon_multimaster
 ```
 
-### Update RosDistro
-
-* Update the version field on rosdistro for your package with a pull request.
-Once the pull requests are accepted:
+The first time you do this it will have no release information in rosdistro, so it will ask you for the release repo, i.e. here ``https://github.com/yujinrobot-release/rocon_multimaster-release.git`. When it finishes the bloom process it will send a pull request to rosdistro.
