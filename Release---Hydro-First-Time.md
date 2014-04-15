@@ -12,7 +12,7 @@ sudo apt-get install python-bloom python-rosdep python-rospkg
 
 You need to do a bit of preparation to sign your source repository up for doing pre-releases.
 
-* Add your source repository to rosdistro's [source.yaml](https://github.com/ros/rosdistro/blob/master/hydro/source.yaml)
+* Add your source repository to rosdistro's [source.yaml](https://github.com/ros/rosdistro/blob/master/hydro/distribution.yaml)
 
 Make sure you add the branch name ('version' key) that you're working from. This will usually be hydro or hydro-devel.
 
