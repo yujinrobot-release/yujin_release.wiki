@@ -24,8 +24,8 @@ This is always out of date....! But not terribly important.
    <td><a href="http://ros.org/wiki/zeroconf_avahi_suite/ChangeList">zeroconf-avahi-suite</a></td><td>0.2.3</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/kobuki">kobuki</a></td><td>0.5.4</td>
-   <td><a href="http://ros.org/wiki/kobuki_core">kobuki_core</a></td><td>0.5.3</td>
+   <td><a href="http://ros.org/wiki/kobuki">kobuki</a></td><td>0.5.6</td>
+   <td><a href="http://ros.org/wiki/kobuki_core">kobuki_core</a></td><td>0.5.4</td>
    <td><a href="http://ros.org/wiki/kobuki_msgs">kobuki_msgs</a></td><td>0.5.0</td>
    <td><a href="http://ros.org/wiki/kobuki_desktop">kobuki_desktop</a></td><td>0.3.0</td>
  </tr>
