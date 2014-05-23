@@ -30,8 +30,8 @@ This is always out of date....! But not terribly important.
    <td><a href="http://ros.org/wiki/kobuki_desktop">kobuki_desktop</a></td><td>0.3.0</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/turtlebot">turtlebot</a></td><td>2.2.0</td>
-   <td><a href="http://ros.org/wiki/turtlebot_apps">turtlebot_apps</a></td><td>2.2.0</td>
+   <td><a href="http://ros.org/wiki/turtlebot">turtlebot</a></td><td>2.2.5</td>
+   <td><a href="http://ros.org/wiki/turtlebot_apps">turtlebot_apps</a></td><td>2.2.5</td>
    <td><a href="http://ros.org/wiki/turtlebot_viz">turtlebot_viz</a></td><td>2.2.0</td>
  </tr>
  <tr>
