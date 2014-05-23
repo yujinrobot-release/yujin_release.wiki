@@ -51,7 +51,7 @@ This is always out of date....! But not terribly important.
    <td><a href="http://ros.org/wiki/rocon_tutorials/ChangeList">rocon-tutorials</a></td><td>0.5.6</td>
  </tr>
  <tr>
-   <td><a href="http://ros.org/wiki/yujin_ocs">yujin-ocs</a></td><td>0.4.0</td>
+   <td><a href="http://ros.org/wiki/yujin_ocs">yujin-ocs</a></td><td>0.5.3</td>
    <td><a href="http://ros.org/wiki/yujin_maps">yujin-maps</a></td><td>0.1.0</td>
  </tr>
 
