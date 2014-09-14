@@ -2,7 +2,7 @@
 
 * [[Indigo :: Rolling Debs]]
 * [[Indigo :: First Time Release]]
-* [[Indigo:: Hydro Upgrade|Upgrade - Hydro to Indigo]]
+* [[Indigo :: Hydro to Indigo]]
 * [[Hydro :: Release|Release - Hydro]]
 * [[Hydro :: First Time Release|Release - Hydro First Time]]
 * [[Hydro :: Local Builds]] - doing prereleases and package building locally.
