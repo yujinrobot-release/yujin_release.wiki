@@ -1,6 +1,6 @@
 ## Instructions
 
-* [[Indigo:: Rolling Debs|Debs - Indigo]]
+* [[Indigo :: Rolling Debs]]
 * [[Indigo :: First Time Release]]
 * [[Indigo:: Hydro Upgrade|Upgrade - Hydro to Indigo]]
 * [[Hydro :: Release|Release - Hydro]]
