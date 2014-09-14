@@ -13,7 +13,7 @@ The following uses the hypothetical repo _foo_.
 ```
 > git clone https://github.com/yujinrobot-release/foo-release
 > cd foo
-
+```
 
 ## Configure
 
