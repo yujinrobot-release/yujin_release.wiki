@@ -1,4 +1,8 @@
-# Preparation
+## Links & Resources
+
+* [Ros Wiki - First Time Release](http://wiki.ros.org/bloom/Tutorials/FirstTimeRelease)
+
+## Preparation
 
 The following uses the hypothetical repo _foo_.
 
