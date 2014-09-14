@@ -1,10 +1,10 @@
 ## Instructions
 
 * [[Indigo:: Rolling Debs|Debs - Indigo]]
-* [[Indigo:: First Time Release|First Time Release - Indigo]]
+* [[Indigo:: First Time Release|Release - Indigo First Time]]
 * [[Indigo:: Hydro Upgrade|Upgrade - Hydro to Indigo]]
 * [[Hydro :: Release|Release - Hydro]]
-* [[Hydro :: First Time Release|First Time Release - Hydro]]
+* [[Hydro :: First Time Release|Release - Hydro First Time]]
 * [[Hydro :: Local Builds]] - doing prereleases and package building locally.
 * [[Groovy :: Wet Release|Release - Groovy Wet]] - catkin stacks.
 * [[Groovy :: Dry Release|Release - Groovy Dry]]
