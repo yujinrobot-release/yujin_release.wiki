@@ -26,7 +26,7 @@ Options to configure:
 * _Upstream Devel Branch_: usually 'indigo'
 * _ROS Distro_ : indigo
 * _Patches Directory_ : None
-* _Release Repository Push URL_: None (it will use your first supplied release URI by default)
+* _Release Repository Push URL_: None (will use your supplied release URI by default)
 * _Releasing Complete, push?_ : yes
 * _Add Documentation?_ : yes if you have sphinx/doxygen organised, no otherwise.
 * _Add Source Information?_ : yes, this lets you pre-release test off the latest commits
