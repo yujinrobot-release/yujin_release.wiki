@@ -13,10 +13,13 @@ The following uses the hypothetical repo _foo_.
 ```
 > git clone https://github.com/yujinrobot-release/foo-release
 > cd foo
+
+
+## Configure
+
+```
 > bloom-release --rosdistro indigo --track indigo foo --edit
 ```
-
-Options to configure:
 
 * First provide a link to the release repo to get it started:
  * `https://github.com/yujinrobot-release/foo-release.git`
