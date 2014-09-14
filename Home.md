@@ -3,8 +3,8 @@
 * [[Indigo :: Rolling Debs]]
 * [[Indigo :: First Time Release]]
 * [[Indigo :: Hydro to Indigo]]
-* [[Hydro :: Release|Release - Hydro]]
-* [[Hydro :: First Time Release|Release - Hydro First Time]]
+* [[Hydro :: Release]]
+* [[Hydro :: First Time Release]]
 * [[Hydro :: Local Builds]] - doing prereleases and package building locally.
 * [[Groovy :: Wet Release|Release - Groovy Wet]] - catkin stacks.
 * [[Groovy :: Dry Release|Release - Groovy Dry]]
