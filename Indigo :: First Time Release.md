@@ -18,9 +18,11 @@ The following uses the hypothetical repo _foo_.
 
 Options to configure:
 
-* First provide a link to the release repo to get it started: `https://github.com/yujinrobot-release/foo-release.git`
+* First provide a link to the release repo to get it started:
+ * `https://github.com/yujinrobot-release/foo-release.git`
 * _Repository Name_: foo
-* _Upstream Repository URI_: url to your code repo, e.g. `https://github.com/stonier/foo.git`
+* _Upstream Repository URI_: url to your code repo
+ * e.g. `https://github.com/stonier/foo.git`
 * _Version_: :{auto}
 * _Release Tag_: :{version}
 * _Upstream Devel Branch_: usually 'indigo'
