@@ -17,7 +17,7 @@ The following uses the hypothetical repo _foo_.
 ## Configure
 
 ```
-> cd foo
+> cd foo-release
 > bloom-release --rosdistro indigo --track indigo foo --edit
 ```
 
