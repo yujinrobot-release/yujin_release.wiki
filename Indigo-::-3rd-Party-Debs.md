@@ -46,3 +46,7 @@ Needs a build type, build depend on cmake, run depend on catkin and any rosdeps 
 
 </package>
 ```
+
+# Bloom
+
+* Create a github release repo at [https://github.com/yujinrobot-release](yujinrobot-release)
