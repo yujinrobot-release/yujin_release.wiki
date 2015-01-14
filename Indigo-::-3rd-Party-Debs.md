@@ -7,7 +7,11 @@ These instructions are for building from a fork where I can make minor changes. 
 * [http://wiki.ros.org/bloom/Tutorials/ReleaseThirdParty](ROS Wiki - Release Third Party)
 * [http://www.ros.org/reps/rep-0136.html](REP 136 - Releasing 3rd Party)
 
-# Modified Files
+# Forking
+
+Fork the original project and create an indigo branch where we will make the changes.
+
+# Modifications
 
 ## Package.xml
 
@@ -55,14 +59,10 @@ Needs a build type, build depend on cmake, run depend on catkin and any rosdeps 
 install(FILES package.xml DESTINATION share/ceres-solver)
 ```
 
+## Tag
+
+Finally, push a tag with the version you specified in the package.xml
+
 # Bloom
 
-* Create a [new repository](https://github.com/organizations/yujinrobot-release/repositories/new) on github.
- * Initialise it with a README.
-* Clone the release repository locally and configure it with bloom for indigo.
-
-```
-> git clone https://github.com/yujinrobot-release/ceres_solver-release
-> cd ceres-solver-release
-> bloom-release --rosdistro indigo --track indigo ceres_solver --edit
-```
+* Follow exactly the instructions for configuring a first time release.
