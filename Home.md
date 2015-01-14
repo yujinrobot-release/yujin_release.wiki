@@ -1,5 +1,6 @@
 ## Instructions
 
+* [[Indigo :: 3rd Party Debs]]
 * [[Indigo :: Rolling Debs]]
 * [[Indigo :: First Time Release]]
 * [[Indigo :: Hydro to Indigo]]
