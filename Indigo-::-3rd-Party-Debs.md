@@ -66,3 +66,20 @@ Finally, push a tag with the version you specified in the package.xml
 # Bloom
 
 * Follow exactly the instructions for configuring a [[Indigo :: First Time Release]].
+
+# Custom CMake Instructions
+
+If you can't just do a `cmake ..`. In the release repo:
+
+```
+> git checkout debian/indigo/ceres_solver
+```
+
+In this branch there should be a debian folder containing the template files, among them: `rules.em`. Edit this file to fit your needs and then commit the changes:
+
+```
+> git add debian/rules.em
+> git commit -m "Customized debian rules file"
+# They recommend to do this, but complains about no patch branch: git-bloom-patch export
+> git-bloom-release indigo
+```
