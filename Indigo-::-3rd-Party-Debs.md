@@ -7,7 +7,9 @@ These instructions are for building from a fork where I can make minor changes. 
 * [http://wiki.ros.org/bloom/Tutorials/ReleaseThirdParty](ROS Wiki - Release Third Party)
 * [http://www.ros.org/reps/rep-0136.html](REP 136 - Releasing 3rd Party)
 
-# Package.xml
+# Modified Files
+
+## Package.xml
 
 Needs a build type, build depend on cmake, run depend on catkin and any rosdeps you require, e.g.
 
@@ -45,6 +47,12 @@ Needs a build type, build depend on cmake, run depend on catkin and any rosdeps 
   </export>
 
 </package>
+```
+
+## CMakeLists.txt
+
+```
+install(FILES package.xml DESTINATION share/ceres-solver)
 ```
 
 # Bloom
