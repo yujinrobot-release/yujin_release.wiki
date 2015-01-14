@@ -65,4 +65,4 @@ Finally, push a tag with the version you specified in the package.xml
 
 # Bloom
 
-* Follow exactly the instructions for configuring a first time release.
+* Follow exactly the instructions for configuring a [[Indigo :: First Time Release]].
