@@ -54,7 +54,7 @@ Needs a build type, build depend on cmake, run depend on catkin and any rosdeps 
 * Clone the release repository locally and configure it with bloom for indigo.
 
 ```
-> git clone https://github.com/yujinrobot-release/ceres-solver-release
+> git clone https://github.com/yujinrobot-release/ceres_solver-release
 > cd ceres-solver-release
-> bloom-release --rosdistro indigo --track indigo ceres-solver --edit
+> bloom-release --rosdistro indigo --track indigo ceres_solver --edit
 ```
