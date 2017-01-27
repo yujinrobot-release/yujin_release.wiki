@@ -34,5 +34,5 @@ The following uses the hypothetical repo _foo_.
 * _Release Repository Push URL_: None (will use your supplied release URI by default)
 * _Releasing Complete, push?_ : yes
 * _Add Documentation?_ : yes if you have sphinx/doxygen organised, no otherwise.
-* _Add Source Information?_ : yes, this lets you pre-release test off the latest commits
+* _Add Source Information?_ : yes, lets you test pre-releases off the latest and adds repo links on the ros wiki page 
 * _Add Maintenance Status?_ : yes, either 'maintained' or 'developed'.
